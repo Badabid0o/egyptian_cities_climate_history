@@ -1,0 +1,156 @@
+# Project Configuration
+project:
+  name: "Egyptian Cities Climate History"
+  period_start: "2005-01-01"
+  period_end: "2008-12-31"
+  target_cities:
+    - Cairo
+    - Alexandria
+    - Aswan
+    - Hurghada
+    - Mersa Matruh
+    - Siwa
+    - Dakhla
+    - Kharga
+    - El Arish
+    - Minya
+
+# Approved city-to-station mapping and coordinates used for Open-Meteo.
+# NOAA coordinates are taken from the approved station metadata.
+cities:
+  - name: Cairo
+    latitude: 30.0444
+    longitude: 31.2357
+    noaa_station_id: null
+    wikipedia_url: "https://en.wikipedia.org/wiki/Cairo"
+  - name: Alexandria
+    latitude: 31.1840
+    longitude: 29.9490
+    noaa_station_id: EGM00062318
+    wikipedia_url: "https://en.wikipedia.org/wiki/Alexandria"
+  - name: Aswan
+    latitude: 23.9667
+    longitude: 32.7831
+    noaa_station_id: EG000062414
+    wikipedia_url: "https://en.wikipedia.org/wiki/Aswan"
+  - name: Hurghada
+    latitude: 27.1500
+    longitude: 33.7167
+    noaa_station_id: EG000062463
+    wikipedia_url: "https://en.wikipedia.org/wiki/Hurghada"
+  - name: Mersa Matruh
+    latitude: 31.3331
+    longitude: 27.2167
+    noaa_station_id: EG000062306
+    wikipedia_url: "https://en.wikipedia.org/wiki/Mersa_Matruh"
+  - name: Siwa
+    latitude: 29.2000
+    longitude: 25.3167
+    noaa_station_id: EG000062417
+    wikipedia_url: "https://en.wikipedia.org/wiki/Siwa_Oasis"
+  - name: Dakhla
+    latitude: 25.4831
+    longitude: 29.0000
+    noaa_station_id: EG000062432
+    wikipedia_url: "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+  - name: Kharga
+    latitude: 25.4500
+    longitude: 30.5330
+    noaa_station_id: EGM00062435
+    wikipedia_url: "https://en.wikipedia.org/wiki/Kharga_Oasis"
+  - name: El Arish
+    latitude: 31.0730
+    longitude: 33.8360
+    noaa_station_id: EGM00062337
+    wikipedia_url: "https://en.wikipedia.org/wiki/Arish"
+  - name: Minya
+    latitude: 28.0830
+    longitude: 30.7330
+    noaa_station_id: EGM00062387
+    wikipedia_url: "https://en.wikipedia.org/wiki/Minya,_Egypt"
+
+# Manual station-name approvals for stations the fuzzy matcher cannot resolve.
+# Keys are NOAA station names; values are the approved target city names.
+station_city_manual_approvals:
+  ASSWAN: Aswan
+  HURGUADA: Hurghada
+
+# NOAA GHCN-Daily sources
+noaa:
+  base_url: "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access"
+  station_list_url: "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt"
+  inventory_url: "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt"
+  country_code: "EG"
+  elements:
+    - TMAX
+    - TMIN
+    - PRCP
+  station_data_url_template: "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/{station_id}.csv"
+  request:
+    timeout_seconds: 30
+    max_retries: 3
+    retry_backoff_factor: 2
+    user_agent: "EgyptClimateProject/1.0 (abdallahadel1852005@gmail.com)"
+
+# Open-Meteo API
+open_meteo:
+  base_url: "https://archive-api.open-meteo.com/v1/archive"
+  timezone: "GMT"
+  daily_variables:
+    - temperature_2m_max
+    - temperature_2m_min
+    - rain_sum
+  request:
+    timeout_seconds: 30
+    max_retries: 3
+    retry_backoff_factor: 2
+    user_agent: "EgyptClimateProject/1.0 (abdallahadel1852005@gmail.com)"
+
+# Wikipedia scraping
+wikipedia:
+  base_url: "https://en.wikipedia.org"
+  climate_page: "https://en.wikipedia.org/wiki/Climate_of_Egypt"
+  request:
+    timeout_seconds: 30
+    max_retries: 3
+    retry_backoff_factor: 2
+    user_agent: "EgyptClimateProject/1.0 (abdallahadel1852005@gmail.com)"
+    rate_limit_seconds: 1.0
+
+# Data quality thresholds
+thresholds:
+  min_coverage_days_total: 300     # Minimum valid TMAX days and minimum valid TMIN days across 2005-2008
+  min_total_coverage_days: 1000    # Minimum total valid days (TMAX + TMIN + PRCP) across 2005-2008
+  max_temp_celsius: 60             # Maximum realistic temperature
+  min_temp_celsius: -20            # Minimum realistic temperature
+  hot_day_threshold_c: 40          # Strictly greater-than threshold for annual hot-day counts
+  fuzzy_match_threshold: 80        # RapidFuzz score threshold for station-city matching
+
+# File paths
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  rejected_dir: "data/rejected"
+  final_dir: "data/final"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  logs_dir: "logs"
+  manifest_file: "data/raw/MANIFEST.csv"
+  station_coverage_file: "reports/station_coverage.csv"
+  station_city_match_file: "reports/station_city_matches.csv"
+  ingestion_summary_file: "reports/ingestion_summary.csv"
+  pipeline_log: "logs/pipeline.log"
+
+# Visualization selections
+visualization:
+  hot_day_cities:
+    - Cairo
+    - Aswan
+  monthly_comparison_city: Cairo
+  histogram_bins: 30
+
+# Cache settings
+cache:
+  enabled: true
+  dir: "data/raw/cache"
+  max_age_days: 7

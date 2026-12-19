@@ -1,0 +1,785 @@
+2026-12-11 11:04:43,720 UTC - INFO - ============================================================
+2026-12-11 11:04:43,720 UTC - INFO - Starting Discovery Stage
+2026-12-11 11:04:43,720 UTC - INFO - Period: 2005-01-01 to 2008-12-31
+2026-12-11 11:04:43,720 UTC - INFO - ============================================================
+2026-12-11 11:04:43,727 UTC - INFO - Downloading NOAA GHCN-Daily station list...
+2026-12-11 11:04:43,727 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt -> data/raw/ghcnd_stations_20261211_090443.txt
+2026-12-11 11:04:50,039 UTC - INFO - Manifest updated: ghcnd_stations_20261211_090443.txt (c0269123866a9363...)
+2026-12-11 11:04:50,039 UTC - INFO - Downloading NOAA GHCN-Daily inventory...
+2026-12-11 11:04:50,039 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt -> data/raw/ghcnd_inventory_20261211_090450.txt
+2026-12-11 11:05:16,087 UTC - INFO - Manifest updated: ghcnd_inventory_20261211_090450.txt (6b86c4a22a70dfdb...)
+2026-12-11 11:05:16,087 UTC - INFO - Parsing Egyptian stations...
+2026-12-11 11:05:16,606 UTC - INFO - Found 29 Egyptian stations from station list
+2026-12-11 11:05:18,566 UTC - INFO - Found 0 inventory entries for Egyptian stations
+2026-12-11 11:05:18,568 UTC - INFO - Measuring actual 2005-2008 coverage for each station...
+2026-12-11 11:05:20,993 UTC - INFO - Manifest updated: EG000062306_data_20261211_090520.csv (51956239cad83926...)
+2026-12-11 11:05:21,019 UTC - WARNING - Unexpected format for EG000062306
+2026-12-11 11:05:22,099 UTC - INFO - Manifest updated: EG000062414_data_20261211_090522.csv (458ccf7ecd215c4c...)
+2026-12-11 11:05:22,119 UTC - WARNING - Unexpected format for EG000062414
+2026-12-11 11:05:23,434 UTC - INFO - Manifest updated: EG000062417_data_20261211_090523.csv (aecf5f207c9d9a48...)
+2026-12-11 11:05:23,456 UTC - WARNING - Unexpected format for EG000062417
+2026-12-11 11:05:24,468 UTC - INFO - Manifest updated: EG000062432_data_20261211_090524.csv (2aa98175294994b2...)
+2026-12-11 11:05:24,481 UTC - WARNING - Unexpected format for EG000062432
+2026-12-11 11:05:25,209 UTC - INFO - Manifest updated: EG000062463_data_20261211_090525.csv (03d707d75911c1cd...)
+2026-12-11 11:05:25,225 UTC - WARNING - Unexpected format for EG000062463
+2026-12-11 11:05:25,574 UTC - INFO - Manifest updated: EG000624200_data_20261211_090525.csv (0e9f23bf315b5cc5...)
+2026-12-11 11:05:25,577 UTC - WARNING - Unexpected format for EG000624200
+2026-12-11 11:05:26,172 UTC - INFO - Manifest updated: EGE00147724_data_20261211_090526.csv (854a290002e121e4...)
+2026-12-11 11:05:26,185 UTC - WARNING - Unexpected format for EGE00147724
+2026-12-11 11:05:27,206 UTC - INFO - Manifest updated: EGE00147726_data_20261211_090527.csv (e308bd325a44eebe...)
+2026-12-11 11:05:27,221 UTC - WARNING - Unexpected format for EGE00147726
+2026-12-11 11:05:27,618 UTC - INFO - Manifest updated: EGE00147727_data_20261211_090527.csv (b5f551879476b2b7...)
+2026-12-11 11:05:27,622 UTC - WARNING - Unexpected format for EGE00147727
+2026-12-11 11:05:28,574 UTC - INFO - Manifest updated: EGE00147728_data_20261211_090528.csv (ff32fc4c4f148996...)
+2026-12-11 11:05:28,586 UTC - WARNING - Unexpected format for EGE00147728
+2026-12-11 11:05:29,308 UTC - INFO - Manifest updated: EGE00147729_data_20261211_090529.csv (80427266dce1557f...)
+2026-12-11 11:05:29,318 UTC - WARNING - Unexpected format for EGE00147729
+2026-12-11 11:05:30,295 UTC - INFO - Manifest updated: EGE00147730_data_20261211_090530.csv (b35d2587d26b7ff1...)
+2026-12-11 11:05:30,309 UTC - WARNING - Unexpected format for EGE00147730
+2026-12-11 11:05:31,003 UTC - INFO - Manifest updated: EGE00147732_data_20261211_090530.csv (87459812dab39232...)
+2026-12-11 11:05:31,018 UTC - WARNING - Unexpected format for EGE00147732
+2026-12-11 11:05:31,808 UTC - INFO - Manifest updated: EGE00147733_data_20261211_090531.csv (17d20f92dc66a503...)
+2026-12-11 11:05:31,820 UTC - WARNING - Unexpected format for EGE00147733
+2026-12-11 11:05:32,410 UTC - INFO - Manifest updated: EGM00062305_data_20261211_090532.csv (2542ef16d975b72c...)
+2026-12-11 11:05:32,417 UTC - WARNING - Unexpected format for EGM00062305
+2026-12-11 11:05:33,413 UTC - INFO - Manifest updated: EGM00062318_data_20261211_090533.csv (b33c56a32fc83218...)
+2026-12-11 11:05:33,437 UTC - WARNING - Unexpected format for EGM00062318
+2026-12-11 11:05:34,214 UTC - INFO - Manifest updated: EGM00062337_data_20261211_090534.csv (a7aff15109dfad4b...)
+2026-12-11 11:05:34,223 UTC - WARNING - Unexpected format for EGM00062337
+2026-12-11 11:05:34,617 UTC - INFO - Manifest updated: EGM00062378_data_20261211_090534.csv (0e04ebb4743d2af5...)
+2026-12-11 11:05:34,620 UTC - WARNING - Unexpected format for EGM00062378
+2026-12-11 11:05:35,472 UTC - INFO - Manifest updated: EGM00062387_data_20261211_090535.csv (068bf40108b51de7...)
+2026-12-11 11:05:35,490 UTC - WARNING - Unexpected format for EGM00062387
+2026-12-11 11:05:36,018 UTC - INFO - Manifest updated: EGM00062403_data_20261211_090536.csv (8dc375f4d4656cbb...)
+2026-12-11 11:05:36,025 UTC - WARNING - Unexpected format for EGM00062403
+2026-12-11 11:05:36,624 UTC - INFO - Manifest updated: EGM00062423_data_20261211_090536.csv (425b83fba183dbf0...)
+2026-12-11 11:05:36,638 UTC - WARNING - Unexpected format for EGM00062423
+2026-12-11 11:05:37,495 UTC - INFO - Manifest updated: EGM00062435_data_20261211_090537.csv (75a52a212b2ae146...)
+2026-12-11 11:05:37,514 UTC - WARNING - Unexpected format for EGM00062435
+2026-12-11 11:05:37,989 UTC - INFO - Manifest updated: EGM00062476_data_20261211_090537.csv (5f5eb61591ab1070...)
+2026-12-11 11:05:37,997 UTC - WARNING - Unexpected format for EGM00062476
+2026-12-11 11:05:39,194 UTC - INFO - Manifest updated: IS000009972_data_20261211_090539.csv (f4a51db383a0963a...)
+2026-12-11 11:05:39,214 UTC - WARNING - Unexpected format for IS000009972
+2026-12-11 11:05:40,637 UTC - INFO - Manifest updated: IS000051690_data_20261211_090540.csv (1b612b409c83f78a...)
+2026-12-11 11:05:40,661 UTC - WARNING - Unexpected format for IS000051690
+2026-12-11 11:05:41,045 UTC - INFO - Manifest updated: ISE00100485_data_20261211_090541.csv (2409b6740dcbc26c...)
+2026-12-11 11:05:41,051 UTC - WARNING - Unexpected format for ISE00100485
+2026-12-11 11:05:42,077 UTC - INFO - Manifest updated: ISE00105694_data_20261211_090542.csv (d3717bb1d8e147ba...)
+2026-12-11 11:05:42,098 UTC - WARNING - Unexpected format for ISE00105694
+2026-12-11 11:05:42,675 UTC - INFO - Manifest updated: ISE00175515_data_20261211_090542.csv (6ca361fec61b8457...)
+2026-12-11 11:05:42,688 UTC - WARNING - Unexpected format for ISE00175515
+2026-12-11 11:05:43,269 UTC - INFO - Manifest updated: ISM00040190_data_20261211_090543.csv (1d56f016615d90a3...)
+2026-12-11 11:05:43,277 UTC - WARNING - Unexpected format for ISM00040190
+2026-12-11 11:05:43,278 UTC - INFO - Matching stations to cities...
+2026-12-11 11:07:38,518 UTC - INFO - ============================================================
+2026-12-11 11:07:38,518 UTC - INFO - Starting Discovery Stage
+2026-12-11 11:07:38,518 UTC - INFO - Period: 2005-01-01 to 2008-12-31
+2026-12-11 11:07:38,518 UTC - INFO - ============================================================
+2026-12-11 11:07:38,518 UTC - INFO - Downloading NOAA GHCN-Daily station list...
+2026-12-11 11:07:38,519 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt -> data/raw/ghcnd_stations_20261211_090738.txt
+2026-12-11 11:07:38,519 UTC - INFO - Cache hit: https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+2026-12-11 11:07:38,608 UTC - INFO - Manifest updated: ghcnd_stations_20261211_090738.txt (c0269123866a9363...)
+2026-12-11 11:07:38,608 UTC - INFO - Downloading NOAA GHCN-Daily inventory...
+2026-12-11 11:07:38,608 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt -> data/raw/ghcnd_inventory_20261211_090738.txt
+2026-12-11 11:07:38,608 UTC - INFO - Cache hit: https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt
+2026-12-11 11:07:38,904 UTC - INFO - Manifest updated: ghcnd_inventory_20261211_090738.txt (6b86c4a22a70dfdb...)
+2026-12-11 11:07:38,904 UTC - INFO - Parsing Egyptian stations...
+2026-12-11 11:07:39,428 UTC - INFO - Found 29 Egyptian stations from station list
+2026-12-11 11:07:41,416 UTC - INFO - Found 0 inventory entries for Egyptian stations
+2026-12-11 11:07:41,419 UTC - INFO - Measuring actual 2005-2008 coverage for each station...
+2026-12-11 11:07:41,422 UTC - INFO - Using cached data for EG000062306
+2026-12-11 11:07:41,441 UTC - INFO - Manifest updated: EG000062306_data_20261211_090741.csv (51956239cad83926...)
+2026-12-11 11:07:41,482 UTC - INFO - Using cached data for EG000062414
+2026-12-11 11:07:41,500 UTC - INFO - Manifest updated: EG000062414_data_20261211_090741.csv (458ccf7ecd215c4c...)
+2026-12-11 11:07:41,562 UTC - INFO - Using cached data for EG000062417
+2026-12-11 11:07:41,585 UTC - INFO - Manifest updated: EG000062417_data_20261211_090741.csv (aecf5f207c9d9a48...)
+2026-12-11 11:07:41,616 UTC - INFO - Using cached data for EG000062432
+2026-12-11 11:07:41,631 UTC - INFO - Manifest updated: EG000062432_data_20261211_090741.csv (2aa98175294994b2...)
+2026-12-11 11:07:41,650 UTC - INFO - Using cached data for EG000062463
+2026-12-11 11:07:41,659 UTC - INFO - Manifest updated: EG000062463_data_20261211_090741.csv (03d707d75911c1cd...)
+2026-12-11 11:07:41,675 UTC - INFO - Using cached data for EG000624200
+2026-12-11 11:07:41,678 UTC - INFO - Manifest updated: EG000624200_data_20261211_090741.csv (0e9f23bf315b5cc5...)
+2026-12-11 11:07:41,682 UTC - INFO - Using cached data for EGE00147724
+2026-12-11 11:07:41,690 UTC - INFO - Manifest updated: EGE00147724_data_20261211_090741.csv (854a290002e121e4...)
+2026-12-11 11:07:41,701 UTC - INFO - Using cached data for EGE00147726
+2026-12-11 11:07:41,712 UTC - INFO - Manifest updated: EGE00147726_data_20261211_090741.csv (e308bd325a44eebe...)
+2026-12-11 11:07:41,733 UTC - INFO - Using cached data for EGE00147727
+2026-12-11 11:07:41,737 UTC - INFO - Manifest updated: EGE00147727_data_20261211_090741.csv (b5f551879476b2b7...)
+2026-12-11 11:07:41,743 UTC - INFO - Using cached data for EGE00147728
+2026-12-11 11:07:41,753 UTC - INFO - Manifest updated: EGE00147728_data_20261211_090741.csv (ff32fc4c4f148996...)
+2026-12-11 11:07:41,771 UTC - INFO - Using cached data for EGE00147729
+2026-12-11 11:07:41,782 UTC - INFO - Manifest updated: EGE00147729_data_20261211_090741.csv (80427266dce1557f...)
+2026-12-11 11:07:41,794 UTC - INFO - Using cached data for EGE00147730
+2026-12-11 11:07:41,813 UTC - INFO - Manifest updated: EGE00147730_data_20261211_090741.csv (b35d2587d26b7ff1...)
+2026-12-11 11:07:41,831 UTC - INFO - Using cached data for EGE00147732
+2026-12-11 11:07:41,842 UTC - INFO - Manifest updated: EGE00147732_data_20261211_090741.csv (87459812dab39232...)
+2026-12-11 11:07:41,860 UTC - INFO - Using cached data for EGE00147733
+2026-12-11 11:07:41,871 UTC - INFO - Manifest updated: EGE00147733_data_20261211_090741.csv (17d20f92dc66a503...)
+2026-12-11 11:07:41,887 UTC - INFO - Using cached data for EGM00062305
+2026-12-11 11:07:41,898 UTC - INFO - Manifest updated: EGM00062305_data_20261211_090741.csv (2542ef16d975b72c...)
+2026-12-11 11:07:41,910 UTC - INFO - Using cached data for EGM00062318
+2026-12-11 11:07:41,925 UTC - INFO - Manifest updated: EGM00062318_data_20261211_090741.csv (b33c56a32fc83218...)
+2026-12-11 11:07:41,952 UTC - INFO - Using cached data for EGM00062337
+2026-12-11 11:07:41,961 UTC - INFO - Manifest updated: EGM00062337_data_20261211_090741.csv (a7aff15109dfad4b...)
+2026-12-11 11:07:41,977 UTC - INFO - Using cached data for EGM00062378
+2026-12-11 11:07:41,980 UTC - INFO - Manifest updated: EGM00062378_data_20261211_090741.csv (0e04ebb4743d2af5...)
+2026-12-11 11:07:41,985 UTC - INFO - Using cached data for EGM00062387
+2026-12-11 11:07:41,995 UTC - INFO - Manifest updated: EGM00062387_data_20261211_090741.csv (068bf40108b51de7...)
+2026-12-11 11:07:42,016 UTC - INFO - Using cached data for EGM00062403
+2026-12-11 11:07:42,022 UTC - INFO - Manifest updated: EGM00062403_data_20261211_090742.csv (8dc375f4d4656cbb...)
+2026-12-11 11:07:42,033 UTC - INFO - Using cached data for EGM00062423
+2026-12-11 11:07:42,039 UTC - INFO - Manifest updated: EGM00062423_data_20261211_090742.csv (425b83fba183dbf0...)
+2026-12-11 11:07:42,055 UTC - INFO - Using cached data for EGM00062435
+2026-12-11 11:07:42,065 UTC - INFO - Manifest updated: EGM00062435_data_20261211_090742.csv (75a52a212b2ae146...)
+2026-12-11 11:07:42,086 UTC - INFO - Using cached data for EGM00062476
+2026-12-11 11:07:42,093 UTC - INFO - Manifest updated: EGM00062476_data_20261211_090742.csv (5f5eb61591ab1070...)
+2026-12-11 11:07:42,103 UTC - INFO - Using cached data for IS000009972
+2026-12-11 11:07:42,122 UTC - INFO - Manifest updated: IS000009972_data_20261211_090742.csv (f4a51db383a0963a...)
+2026-12-11 11:07:42,151 UTC - INFO - Using cached data for IS000051690
+2026-12-11 11:07:42,173 UTC - INFO - Manifest updated: IS000051690_data_20261211_090742.csv (1b612b409c83f78a...)
+2026-12-11 11:07:42,208 UTC - INFO - Using cached data for ISE00100485
+2026-12-11 11:07:42,213 UTC - INFO - Manifest updated: ISE00100485_data_20261211_090742.csv (2409b6740dcbc26c...)
+2026-12-11 11:07:42,220 UTC - INFO - Using cached data for ISE00105694
+2026-12-11 11:07:42,239 UTC - INFO - Manifest updated: ISE00105694_data_20261211_090742.csv (d3717bb1d8e147ba...)
+2026-12-11 11:07:42,269 UTC - INFO - Using cached data for ISE00175515
+2026-12-11 11:07:42,278 UTC - INFO - Manifest updated: ISE00175515_data_20261211_090742.csv (6ca361fec61b8457...)
+2026-12-11 11:07:42,292 UTC - INFO - Using cached data for ISM00040190
+2026-12-11 11:07:42,298 UTC - INFO - Manifest updated: ISM00040190_data_20261211_090742.csv (1d56f016615d90a3...)
+2026-12-11 11:07:42,310 UTC - INFO - Matching stations to cities...
+2026-12-11 11:07:42,313 UTC - INFO - Saved station coverage to reports/station_coverage.csv
+2026-12-11 11:07:42,313 UTC - INFO - Saved station-city matches for review to reports/station_city_matches.csv
+2026-12-11 11:07:42,313 UTC - INFO - 
+============================================================
+2026-12-11 11:07:42,313 UTC - INFO - PROPOSED CITIES AND STATIONS
+2026-12-11 11:07:42,313 UTC - INFO - ============================================================
+2026-12-11 11:07:42,314 UTC - WARNING - ⚠ Cairo: Station EGE00147727 (CAIRO ABBASSIA) - TMAX: 0, TMIN: 0, PRCP: 0 days (INSUFFICIENT COVERAGE)
+2026-12-11 11:07:42,314 UTC - INFO - ✓ Alexandria: Station EGM00062318 (ALEXANDRIA INTL) - TMAX: 1461, TMIN: 1461, PRCP: 1461 days
+2026-12-11 11:07:42,315 UTC - WARNING - ✗ Aswan: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,315 UTC - WARNING - ✗ Hurghada: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,315 UTC - WARNING - ✗ Luxor: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,316 UTC - WARNING - ⚠ Port Said: Station EGE00147726 (PORT SAID) - TMAX: 0, TMIN: 0, PRCP: 0 days (INSUFFICIENT COVERAGE)
+2026-12-11 11:07:42,316 UTC - WARNING - ⚠ Suez: Station EGE00147733 (EL SUEZ) - TMAX: 0, TMIN: 0, PRCP: 0 days (INSUFFICIENT COVERAGE)
+2026-12-11 11:07:42,317 UTC - WARNING - ✗ Asyut: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,317 UTC - WARNING - ✗ Tanta: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,318 UTC - WARNING - ✗ Mansoura: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:07:42,318 UTC - INFO - 
+Discovery stage complete!
+2026-12-11 11:07:42,318 UTC - INFO - Manifest: data/raw/MANIFEST.csv
+2026-12-11 11:07:42,318 UTC - INFO - Coverage report: reports/station_coverage.csv
+2026-12-11 11:07:42,318 UTC - INFO - Match review: reports/station_city_matches.csv
+2026-12-11 11:17:59,430 UTC - INFO - ============================================================
+2026-12-11 11:17:59,430 UTC - INFO - Starting Discovery Stage
+2026-12-11 11:17:59,430 UTC - INFO - Period: 2005-01-01 to 2008-12-31
+2026-12-11 11:17:59,430 UTC - INFO - ============================================================
+2026-12-11 11:17:59,430 UTC - INFO - Downloading NOAA GHCN-Daily station list...
+2026-12-11 11:17:59,430 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt -> data/raw/ghcnd_stations_20261211_091759.txt
+2026-12-11 11:17:59,430 UTC - INFO - Cache hit: https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+2026-12-11 11:17:59,516 UTC - INFO - Manifest updated: ghcnd_stations_20261211_091759.txt (c0269123866a9363...)
+2026-12-11 11:17:59,516 UTC - INFO - Downloading NOAA GHCN-Daily inventory...
+2026-12-11 11:17:59,516 UTC - INFO - Downloading https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt -> data/raw/ghcnd_inventory_20261211_091759.txt
+2026-12-11 11:17:59,517 UTC - INFO - Cache hit: https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt
+2026-12-11 11:17:59,748 UTC - INFO - Manifest updated: ghcnd_inventory_20261211_091759.txt (6b86c4a22a70dfdb...)
+2026-12-11 11:17:59,748 UTC - INFO - Parsing Egyptian stations...
+2026-12-11 11:18:00,275 UTC - INFO - Found 29 Egyptian stations from station list
+2026-12-11 11:18:02,223 UTC - INFO - Found 0 inventory entries for Egyptian stations
+2026-12-11 11:18:02,225 UTC - INFO - Measuring actual 2005-2008 coverage for each station...
+2026-12-11 11:18:02,229 UTC - INFO - Using cached data for EG000062306
+2026-12-11 11:18:02,249 UTC - INFO - Manifest updated: EG000062306_data_20261211_091802.csv (51956239cad83926...)
+2026-12-11 11:18:02,286 UTC - INFO - Using cached data for EG000062414
+2026-12-11 11:18:02,317 UTC - INFO - Manifest updated: EG000062414_data_20261211_091802.csv (458ccf7ecd215c4c...)
+2026-12-11 11:18:02,376 UTC - INFO - Using cached data for EG000062417
+2026-12-11 11:18:02,394 UTC - INFO - Manifest updated: EG000062417_data_20261211_091802.csv (aecf5f207c9d9a48...)
+2026-12-11 11:18:02,424 UTC - INFO - Using cached data for EG000062432
+2026-12-11 11:18:02,433 UTC - INFO - Manifest updated: EG000062432_data_20261211_091802.csv (2aa98175294994b2...)
+2026-12-11 11:18:02,450 UTC - INFO - Using cached data for EG000062463
+2026-12-11 11:18:02,458 UTC - INFO - Manifest updated: EG000062463_data_20261211_091802.csv (03d707d75911c1cd...)
+2026-12-11 11:18:02,475 UTC - INFO - Using cached data for EG000624200
+2026-12-11 11:18:02,477 UTC - INFO - Manifest updated: EG000624200_data_20261211_091802.csv (0e9f23bf315b5cc5...)
+2026-12-11 11:18:02,482 UTC - INFO - Using cached data for EGE00147724
+2026-12-11 11:18:02,488 UTC - INFO - Manifest updated: EGE00147724_data_20261211_091802.csv (854a290002e121e4...)
+2026-12-11 11:18:02,499 UTC - INFO - Using cached data for EGE00147726
+2026-12-11 11:18:02,510 UTC - INFO - Manifest updated: EGE00147726_data_20261211_091802.csv (e308bd325a44eebe...)
+2026-12-11 11:18:02,529 UTC - INFO - Using cached data for EGE00147727
+2026-12-11 11:18:02,534 UTC - INFO - Manifest updated: EGE00147727_data_20261211_091802.csv (b5f551879476b2b7...)
+2026-12-11 11:18:02,543 UTC - INFO - Using cached data for EGE00147728
+2026-12-11 11:18:02,557 UTC - INFO - Manifest updated: EGE00147728_data_20261211_091802.csv (ff32fc4c4f148996...)
+2026-12-11 11:18:02,575 UTC - INFO - Using cached data for EGE00147729
+2026-12-11 11:18:02,582 UTC - INFO - Manifest updated: EGE00147729_data_20261211_091802.csv (80427266dce1557f...)
+2026-12-11 11:18:02,593 UTC - INFO - Using cached data for EGE00147730
+2026-12-11 11:18:02,605 UTC - INFO - Manifest updated: EGE00147730_data_20261211_091802.csv (b35d2587d26b7ff1...)
+2026-12-11 11:18:02,623 UTC - INFO - Using cached data for EGE00147732
+2026-12-11 11:18:02,631 UTC - INFO - Manifest updated: EGE00147732_data_20261211_091802.csv (87459812dab39232...)
+2026-12-11 11:18:02,643 UTC - INFO - Using cached data for EGE00147733
+2026-12-11 11:18:02,653 UTC - INFO - Manifest updated: EGE00147733_data_20261211_091802.csv (17d20f92dc66a503...)
+2026-12-11 11:18:02,669 UTC - INFO - Using cached data for EGM00062305
+2026-12-11 11:18:02,677 UTC - INFO - Manifest updated: EGM00062305_data_20261211_091802.csv (2542ef16d975b72c...)
+2026-12-11 11:18:02,689 UTC - INFO - Using cached data for EGM00062318
+2026-12-11 11:18:02,705 UTC - INFO - Manifest updated: EGM00062318_data_20261211_091802.csv (b33c56a32fc83218...)
+2026-12-11 11:18:02,732 UTC - INFO - Using cached data for EGM00062337
+2026-12-11 11:18:02,743 UTC - INFO - Manifest updated: EGM00062337_data_20261211_091802.csv (a7aff15109dfad4b...)
+2026-12-11 11:18:02,764 UTC - INFO - Using cached data for EGM00062378
+2026-12-11 11:18:02,768 UTC - INFO - Manifest updated: EGM00062378_data_20261211_091802.csv (0e04ebb4743d2af5...)
+2026-12-11 11:18:02,776 UTC - INFO - Using cached data for EGM00062387
+2026-12-11 11:18:02,789 UTC - INFO - Manifest updated: EGM00062387_data_20261211_091802.csv (068bf40108b51de7...)
+2026-12-11 11:18:02,814 UTC - INFO - Using cached data for EGM00062403
+2026-12-11 11:18:02,821 UTC - INFO - Manifest updated: EGM00062403_data_20261211_091802.csv (8dc375f4d4656cbb...)
+2026-12-11 11:18:02,839 UTC - INFO - Using cached data for EGM00062423
+2026-12-11 11:18:02,849 UTC - INFO - Manifest updated: EGM00062423_data_20261211_091802.csv (425b83fba183dbf0...)
+2026-12-11 11:18:02,866 UTC - INFO - Using cached data for EGM00062435
+2026-12-11 11:18:02,878 UTC - INFO - Manifest updated: EGM00062435_data_20261211_091802.csv (75a52a212b2ae146...)
+2026-12-11 11:18:02,902 UTC - INFO - Using cached data for EGM00062476
+2026-12-11 11:18:02,907 UTC - INFO - Manifest updated: EGM00062476_data_20261211_091802.csv (5f5eb61591ab1070...)
+2026-12-11 11:18:02,917 UTC - INFO - Using cached data for IS000009972
+2026-12-11 11:18:02,933 UTC - INFO - Manifest updated: IS000009972_data_20261211_091802.csv (f4a51db383a0963a...)
+2026-12-11 11:18:02,962 UTC - INFO - Using cached data for IS000051690
+2026-12-11 11:18:02,985 UTC - INFO - Manifest updated: IS000051690_data_20261211_091802.csv (1b612b409c83f78a...)
+2026-12-11 11:18:03,020 UTC - INFO - Using cached data for ISE00100485
+2026-12-11 11:18:03,024 UTC - INFO - Manifest updated: ISE00100485_data_20261211_091803.csv (2409b6740dcbc26c...)
+2026-12-11 11:18:03,030 UTC - INFO - Using cached data for ISE00105694
+2026-12-11 11:18:03,050 UTC - INFO - Manifest updated: ISE00105694_data_20261211_091803.csv (d3717bb1d8e147ba...)
+2026-12-11 11:18:03,077 UTC - INFO - Using cached data for ISE00175515
+2026-12-11 11:18:03,085 UTC - INFO - Manifest updated: ISE00175515_data_20261211_091803.csv (6ca361fec61b8457...)
+2026-12-11 11:18:03,098 UTC - INFO - Using cached data for ISM00040190
+2026-12-11 11:18:03,104 UTC - INFO - Manifest updated: ISM00040190_data_20261211_091803.csv (1d56f016615d90a3...)
+2026-12-11 11:18:03,115 UTC - INFO - Matching stations to cities...
+2026-12-11 11:18:03,118 UTC - INFO - Saved station coverage to reports/station_coverage.csv
+2026-12-11 11:18:03,118 UTC - INFO - Saved station-city matches for review to reports/station_city_matches.csv
+2026-12-11 11:18:03,118 UTC - INFO - 
+============================================================
+2026-12-11 11:18:03,118 UTC - INFO - PROPOSED CITIES AND STATIONS
+2026-12-11 11:18:03,118 UTC - INFO - ============================================================
+2026-12-11 11:18:03,119 UTC - WARNING - ⚠ Cairo: Station EGE00147727 (CAIRO ABBASSIA) - TMAX: 0, TMIN: 0, PRCP: 0 days (INSUFFICIENT COVERAGE)
+2026-12-11 11:18:03,119 UTC - INFO - ✓ Alexandria: Station EGM00062318 (ALEXANDRIA INTL) - TMAX: 1461, TMIN: 1461, PRCP: 1461 days
+2026-12-11 11:18:03,120 UTC - WARNING - ✗ Aswan: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:18:03,120 UTC - WARNING - ✗ Hurghada: NO STATION FOUND - Will use Open-Meteo only
+2026-12-11 11:18:03,121 UTC - INFO - ✓ Mersa Matruh: Station EG000062306 (MERSA MATRUH) - TMAX: 1460, TMIN: 1460, PRCP: 1460 days
+2026-12-11 11:18:03,121 UTC - INFO - ✓ Siwa: Station EG000062417 (SIWA) - TMAX: 1459, TMIN: 1459, PRCP: 1459 days
+2026-12-11 11:18:03,122 UTC - INFO - ✓ Dakhla: Station EG000062432 (DAKHLA) - TMAX: 1404, TMIN: 1404, PRCP: 1404 days
+2026-12-11 11:18:03,122 UTC - INFO - ✓ Kharga: Station EGM00062435 (KHARGA) - TMAX: 1447, TMIN: 1447, PRCP: 1447 days
+2026-12-11 11:18:03,123 UTC - INFO - ✓ El Arish: Station EGM00062337 (EL ARISH INTL) - TMAX: 1456, TMIN: 1456, PRCP: 1456 days
+2026-12-11 11:18:03,123 UTC - INFO - ✓ Minya: Station EGM00062387 (MINYA) - TMAX: 1460, TMIN: 1460, PRCP: 1460 days
+2026-12-11 11:18:03,123 UTC - INFO - 
+Discovery stage complete!
+2026-12-11 11:18:03,124 UTC - INFO - Manifest: data/raw/MANIFEST.csv
+2026-12-11 11:18:03,124 UTC - INFO - Coverage report: reports/station_coverage.csv
+2026-12-11 11:18:03,124 UTC - INFO - Match review: reports/station_city_matches.csv
+2026-12-11 09:31:28,642 UTC - INFO - Starting ingestion; output=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history; period=2005-01-01 to 2008-12-31; sample_size=0; offline=False
+2026-12-11 09:31:28,767 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/robots.txt
+2026-12-11 09:31:28,768 UTC - INFO - RAW SAVE    wikipedia_robots_20261211_093128_767372.txt sha256=48b98d80c8444d37cdf50cc9a4d2257b66039477e581066d2356062a4cbd678f rows=712
+2026-12-11 09:31:28,769 UTC - INFO - Wikipedia robots.txt loaded; minimum live-request interval=1.0s
+2026-12-11 09:31:29,251 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=30.0444&longitude=31.2357&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:31:29,255 UTC - INFO - RAW SAVE    openmeteo_cairo_2005-01-01_2008-12-31_20261211_093129_253876.json sha256=117a2c950a15748945168c1d0b973fd7161d0986857c5317192be21a0c54a884 rows=1461
+2026-12-11 09:31:29,948 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Cairo
+2026-12-11 09:31:29,957 UTC - INFO - RAW SAVE    wikipedia_cairo_20261211_093129_949925.html sha256=72b5c11c9c9a258e780cfd8d3dd053b5a7310c5d10b1d74d5e67deec1de1eadb rows=3592
+2026-12-11 09:31:30,196 UTC - INFO - Cairo Wikipedia climate table present=True count=1
+2026-12-11 09:32:19,241 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062318.csv
+2026-12-11 09:32:19,300 UTC - INFO - RAW SAVE    noaa_EGM00062318_20261211_093219_288894.csv sha256=b33c56a32fc83218d9eea158fe1b79818c282e68d7f30d00c04d8b76bbff1ada rows=21198
+2026-12-11 09:32:19,386 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.184&longitude=29.949&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:19,390 UTC - INFO - RAW SAVE    openmeteo_alexandria_2005-01-01_2008-12-31_20261211_093219_388708.json sha256=d5f38ee2174214603ac3a682efbb72d25cd04090ca4f8e398273a3ae36c0f7f9 rows=1461
+2026-12-11 09:32:19,487 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Alexandria
+2026-12-11 09:32:19,500 UTC - INFO - RAW SAVE    wikipedia_alexandria_20261211_093219_488829.html sha256=81b991c81176a6fcf538718df52b4c280f8ec43beec0be48c1356dd098fe4f52 rows=2525
+2026-12-11 09:32:19,666 UTC - INFO - Alexandria Wikipedia climate table present=True count=1
+2026-12-11 09:32:22,465 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062414.csv
+2026-12-11 09:32:22,562 UTC - INFO - RAW SAVE    noaa_EG000062414_20261211_093222_508394.csv sha256=458ccf7ecd215c4ce0b1b97ed8fec6b0f6fd66f1380f4363b18316ca666e58c9 rows=20117
+2026-12-11 09:32:23,312 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=23.9667&longitude=32.7831&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:23,316 UTC - INFO - RAW SAVE    openmeteo_aswan_2005-01-01_2008-12-31_20261211_093223_315325.json sha256=3ba281664da37d5762e1af5f18fab3d4d1641185d43f1a321b65b3f788379d7d rows=1461
+2026-12-11 09:32:23,417 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Aswan
+2026-12-11 09:32:23,428 UTC - INFO - RAW SAVE    wikipedia_aswan_20261211_093223_418763.html sha256=b99a8c2a78f4aa391677605a09dfdc415b4dfd672032cb3deabbe334b0664e2f rows=2329
+2026-12-11 09:32:23,554 UTC - INFO - Aswan Wikipedia climate table present=True count=1
+2026-12-11 09:32:24,961 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062463.csv
+2026-12-11 09:32:24,994 UTC - INFO - RAW SAVE    noaa_EG000062463_20261211_093224_988139.csv sha256=03d707d75911c1cd347d4d7da08a1f8aa95904ba66da82ea1f176a20389ee3e4 rows=12917
+2026-12-11 09:32:25,216 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=27.15&longitude=33.7167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:25,221 UTC - INFO - RAW SAVE    openmeteo_hurghada_2005-01-01_2008-12-31_20261211_093225_219855.json sha256=d8f4556f6d8cb22b7d224cad0dae488434ca3221395177e2cf68ff1347ad5f0a rows=1461
+2026-12-11 09:32:25,296 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Hurghada
+2026-12-11 09:32:25,301 UTC - INFO - RAW SAVE    wikipedia_hurghada_20261211_093225_297506.html sha256=9f4e6a8551c7d93545c4cf68342b742cc1243700b3051886d8c826a145036925 rows=1694
+2026-12-11 09:32:25,379 UTC - INFO - Hurghada Wikipedia climate table present=True count=2
+2026-12-11 09:32:26,970 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062306.csv
+2026-12-11 09:32:27,052 UTC - INFO - RAW SAVE    noaa_EG000062306_20261211_093227_036903.csv sha256=51956239cad839265fd8d3337dfd058eec8578646093cfad5e855755faa2febd rows=30452
+2026-12-11 09:32:27,134 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.3331&longitude=27.2167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:27,138 UTC - INFO - RAW SAVE    openmeteo_mersa_matruh_2005-01-01_2008-12-31_20261211_093227_136667.json sha256=747d8dc1c2b3e5e83924a3f63ee1404591d57fc06aefc4917844f9fbf47eb94c rows=1461
+2026-12-11 09:32:27,207 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Mersa_Matruh
+2026-12-11 09:32:27,211 UTC - INFO - RAW SAVE    wikipedia_mersa_matruh_20261211_093227_208192.html sha256=f004f75108b0558a511a51a227b5ce331a286dfa1015df54454bbd7b016eb938 rows=1368
+2026-12-11 09:32:27,315 UTC - INFO - Mersa Matruh Wikipedia climate table present=True count=1
+2026-12-11 09:32:28,659 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062417.csv
+2026-12-11 09:32:28,730 UTC - INFO - RAW SAVE    noaa_EG000062417_20261211_093228_719845.csv sha256=aecf5f207c9d9a48e71ee0cf404434fca5d5b225f7000ccf476b206ef6beb397 rows=28234
+2026-12-11 09:32:29,053 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=29.2&longitude=25.3167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:29,055 UTC - INFO - RAW SAVE    openmeteo_siwa_2005-01-01_2008-12-31_20261211_093229_054535.json sha256=5c40f0bdb7349cf545a16972d006d2bde21e916c6eb2f24eb8686b5bd908acc1 rows=1461
+2026-12-11 09:32:29,133 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Siwa_Oasis
+2026-12-11 09:32:29,139 UTC - INFO - RAW SAVE    wikipedia_siwa_20261211_093229_134100.html sha256=4ee26c1323f1711d662276333f5d0a10b26ba2c2fef62b0995f98de45363d511 rows=1569
+2026-12-11 09:32:29,212 UTC - INFO - Siwa Wikipedia climate table present=True count=1
+2026-12-11 09:32:30,153 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062432.csv
+2026-12-11 09:32:30,184 UTC - INFO - RAW SAVE    noaa_EG000062432_20261211_093230_178844.csv sha256=2aa98175294994b23e74d602eb4fcbb9b93bb6a2ba9634c97cdfae45bdc24646 rows=12981
+2026-12-11 09:32:31,325 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=25.4831&longitude=29.0&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:31,329 UTC - INFO - RAW SAVE    openmeteo_dakhla_2005-01-01_2008-12-31_20261211_093231_327663.json sha256=3e08438982e8681f334b6c14deec888d14b847f9587e20a4e9839923e77e6ca5 rows=1461
+2026-12-11 09:32:31,393 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Dakhla_Oasis
+2026-12-11 09:32:31,397 UTC - INFO - RAW SAVE    wikipedia_dakhla_20261211_093231_393502.html sha256=cdaca7f76b5e6d6b10972c951931941a97586a822bb89e333a9dce889febaf77 rows=1363
+2026-12-11 09:32:31,444 UTC - INFO - Dakhla Wikipedia climate table present=True count=1
+2026-12-11 09:32:33,138 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062435.csv
+2026-12-11 09:32:33,189 UTC - INFO - RAW SAVE    noaa_EGM00062435_20261211_093233_180549.csv sha256=75a52a212b2ae14642d93399209271a1c5407d0d422c3491ab4253feaaaec760 rows=17525
+2026-12-11 09:32:34,346 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=25.45&longitude=30.533&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:34,350 UTC - INFO - RAW SAVE    openmeteo_kharga_2005-01-01_2008-12-31_20261211_093234_349284.json sha256=8a91957978d77dc0a5be250e2da88c67333369807321fe170375b723f5172d8a rows=1461
+2026-12-11 09:32:34,434 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Kharga_Oasis
+2026-12-11 09:32:34,438 UTC - INFO - RAW SAVE    wikipedia_kharga_20261211_093234_435128.html sha256=7afda944efff284efc2d64dd9dbb4f34efb0b9595e6565929b3e25071294d170 rows=1358
+2026-12-11 09:32:34,494 UTC - INFO - Kharga Wikipedia climate table present=True count=1
+2026-12-11 09:32:36,595 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062337.csv
+2026-12-11 09:32:36,632 UTC - INFO - RAW SAVE    noaa_EGM00062337_20261211_093236_626828.csv sha256=a7aff15109dfad4b374da591fc0dbd8c8e024dd7816f4657803a952fb9790af3 rows=12109
+2026-12-11 09:32:37,202 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.073&longitude=33.836&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:37,206 UTC - INFO - RAW SAVE    openmeteo_el_arish_2005-01-01_2008-12-31_20261211_093237_204792.json sha256=38b95b847b695414606f9365243d24a8b866c89a8de9681a7d49c9fd9021452a rows=1461
+2026-12-11 09:32:37,396 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Arish
+2026-12-11 09:32:37,402 UTC - INFO - RAW SAVE    wikipedia_el_arish_20261211_093237_397803.html sha256=5fff9bc183b9599ae498351538dc53641ea3ac38409ca15cd28f4d7a7ca1cfbd rows=1456
+2026-12-11 09:32:37,466 UTC - INFO - El Arish Wikipedia climate table present=True count=1
+2026-12-11 09:32:57,462 UTC - INFO - FETCH NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062387.csv
+2026-12-11 09:32:57,510 UTC - INFO - RAW SAVE    noaa_EGM00062387_20261211_093257_500769.csv sha256=068bf40108b51de74cacc7b03c5d7675b58bb3f548dec6dc80f6edf981a6ee05 rows=17616
+2026-12-11 09:32:57,799 UTC - INFO - FETCH Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=28.083&longitude=30.733&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:32:57,803 UTC - INFO - RAW SAVE    openmeteo_minya_2005-01-01_2008-12-31_20261211_093257_802040.json sha256=346524d188a23cbd2967fd11584935a2af06577cd0b233bc8b9a92bbd8a5d63c rows=1461
+2026-12-11 09:32:57,914 UTC - INFO - FETCH Wikipedia  https://en.wikipedia.org/wiki/Minya,_Egypt
+2026-12-11 09:32:57,918 UTC - INFO - RAW SAVE    wikipedia_minya_20261211_093257_915162.html sha256=f0d6d4cce2253fcbd5e4192feb1419483523ea0b9f54c3f432b85a0c8d037a75 rows=1450
+2026-12-11 09:32:57,980 UTC - INFO - Minya Wikipedia climate table present=True count=1
+2026-12-11 09:32:58,202 UTC - INFO - INGESTION RUN STATS network_requests=30 cache_hits=0 raw_saved=30 raw_reused=0 manifest_hashes=123/123 missing=0 mismatched=0
+2026-12-11 09:32:58,202 UTC - INFO - Summary written to /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/ingestion_summary.csv
+2026-12-11 09:32:58,202 UTC - INFO - Ingestion completed successfully
+2026-12-11 09:33:23,176 UTC - INFO - Starting ingestion; output=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history; period=2005-01-01 to 2008-12-31; sample_size=0; offline=False
+2026-12-11 09:33:23,177 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/robots.txt
+2026-12-11 09:33:23,177 UTC - INFO - RAW REUSE   wikipedia_robots_20261211_093128_767372.txt
+2026-12-11 09:33:23,178 UTC - INFO - Wikipedia robots.txt loaded; minimum live-request interval=1.0s
+2026-12-11 09:33:23,179 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=30.0444&longitude=31.2357&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:23,180 UTC - INFO - RAW REUSE   openmeteo_cairo_2005-01-01_2008-12-31_20261211_093129_253876.json
+2026-12-11 09:33:23,181 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Cairo
+2026-12-11 09:33:23,184 UTC - INFO - RAW REUSE   wikipedia_cairo_20261211_093129_949925.html
+2026-12-11 09:33:23,419 UTC - INFO - Cairo Wikipedia climate table present=True count=1
+2026-12-11 09:33:23,421 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062318.csv
+2026-12-11 09:33:23,465 UTC - INFO - RAW REUSE   noaa_EGM00062318_20261211_093219_288894.csv
+2026-12-11 09:33:23,465 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.184&longitude=29.949&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:23,466 UTC - INFO - RAW REUSE   openmeteo_alexandria_2005-01-01_2008-12-31_20261211_093219_388708.json
+2026-12-11 09:33:23,467 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Alexandria
+2026-12-11 09:33:23,468 UTC - INFO - RAW REUSE   wikipedia_alexandria_20261211_093219_488829.html
+2026-12-11 09:33:23,622 UTC - INFO - Alexandria Wikipedia climate table present=True count=1
+2026-12-11 09:33:23,624 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062414.csv
+2026-12-11 09:33:23,662 UTC - INFO - RAW REUSE   noaa_EG000062414_20261211_093222_508394.csv
+2026-12-11 09:33:23,662 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=23.9667&longitude=32.7831&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:23,663 UTC - INFO - RAW REUSE   openmeteo_aswan_2005-01-01_2008-12-31_20261211_093223_315325.json
+2026-12-11 09:33:23,664 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Aswan
+2026-12-11 09:33:23,665 UTC - INFO - RAW REUSE   wikipedia_aswan_20261211_093223_418763.html
+2026-12-11 09:33:23,781 UTC - INFO - Aswan Wikipedia climate table present=True count=1
+2026-12-11 09:33:23,782 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062463.csv
+2026-12-11 09:33:23,804 UTC - INFO - RAW REUSE   noaa_EG000062463_20261211_093224_988139.csv
+2026-12-11 09:33:23,805 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=27.15&longitude=33.7167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:23,806 UTC - INFO - RAW REUSE   openmeteo_hurghada_2005-01-01_2008-12-31_20261211_093225_219855.json
+2026-12-11 09:33:23,807 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Hurghada
+2026-12-11 09:33:23,808 UTC - INFO - RAW REUSE   wikipedia_hurghada_20261211_093225_297506.html
+2026-12-11 09:33:23,870 UTC - INFO - Hurghada Wikipedia climate table present=True count=2
+2026-12-11 09:33:23,872 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062306.csv
+2026-12-11 09:33:23,929 UTC - INFO - RAW REUSE   noaa_EG000062306_20261211_093227_036903.csv
+2026-12-11 09:33:23,929 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.3331&longitude=27.2167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:23,931 UTC - INFO - RAW REUSE   openmeteo_mersa_matruh_2005-01-01_2008-12-31_20261211_093227_136667.json
+2026-12-11 09:33:23,931 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Mersa_Matruh
+2026-12-11 09:33:23,932 UTC - INFO - RAW REUSE   wikipedia_mersa_matruh_20261211_093227_208192.html
+2026-12-11 09:33:24,022 UTC - INFO - Mersa Matruh Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,024 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062417.csv
+2026-12-11 09:33:24,072 UTC - INFO - RAW REUSE   noaa_EG000062417_20261211_093228_719845.csv
+2026-12-11 09:33:24,073 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=29.2&longitude=25.3167&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:24,074 UTC - INFO - RAW REUSE   openmeteo_siwa_2005-01-01_2008-12-31_20261211_093229_054535.json
+2026-12-11 09:33:24,076 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Siwa_Oasis
+2026-12-11 09:33:24,077 UTC - INFO - RAW REUSE   wikipedia_siwa_20261211_093229_134100.html
+2026-12-11 09:33:24,147 UTC - INFO - Siwa Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,149 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EG000062432.csv
+2026-12-11 09:33:24,172 UTC - INFO - RAW REUSE   noaa_EG000062432_20261211_093230_178844.csv
+2026-12-11 09:33:24,173 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=25.4831&longitude=29.0&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:24,174 UTC - INFO - RAW REUSE   openmeteo_dakhla_2005-01-01_2008-12-31_20261211_093231_327663.json
+2026-12-11 09:33:24,174 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Dakhla_Oasis
+2026-12-11 09:33:24,175 UTC - INFO - RAW REUSE   wikipedia_dakhla_20261211_093231_393502.html
+2026-12-11 09:33:24,217 UTC - INFO - Dakhla Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,219 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062435.csv
+2026-12-11 09:33:24,249 UTC - INFO - RAW REUSE   noaa_EGM00062435_20261211_093233_180549.csv
+2026-12-11 09:33:24,250 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=25.45&longitude=30.533&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:24,251 UTC - INFO - RAW REUSE   openmeteo_kharga_2005-01-01_2008-12-31_20261211_093234_349284.json
+2026-12-11 09:33:24,252 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Kharga_Oasis
+2026-12-11 09:33:24,252 UTC - INFO - RAW REUSE   wikipedia_kharga_20261211_093234_435128.html
+2026-12-11 09:33:24,294 UTC - INFO - Kharga Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,295 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062337.csv
+2026-12-11 09:33:24,317 UTC - INFO - RAW REUSE   noaa_EGM00062337_20261211_093236_626828.csv
+2026-12-11 09:33:24,318 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=31.073&longitude=33.836&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:24,319 UTC - INFO - RAW REUSE   openmeteo_el_arish_2005-01-01_2008-12-31_20261211_093237_204792.json
+2026-12-11 09:33:24,320 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Arish
+2026-12-11 09:33:24,320 UTC - INFO - RAW REUSE   wikipedia_el_arish_20261211_093237_397803.html
+2026-12-11 09:33:24,372 UTC - INFO - El Arish Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,373 UTC - INFO - CACHE NOAA       https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/EGM00062387.csv
+2026-12-11 09:33:24,403 UTC - INFO - RAW REUSE   noaa_EGM00062387_20261211_093257_500769.csv
+2026-12-11 09:33:24,404 UTC - INFO - CACHE Open-Meteo https://archive-api.open-meteo.com/v1/archive?latitude=28.083&longitude=30.733&start_date=2005-01-01&end_date=2008-12-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Crain_sum&timezone=GMT
+2026-12-11 09:33:24,405 UTC - INFO - RAW REUSE   openmeteo_minya_2005-01-01_2008-12-31_20261211_093257_802040.json
+2026-12-11 09:33:24,406 UTC - INFO - CACHE Wikipedia  https://en.wikipedia.org/wiki/Minya,_Egypt
+2026-12-11 09:33:24,407 UTC - INFO - RAW REUSE   wikipedia_minya_20261211_093257_915162.html
+2026-12-11 09:33:24,456 UTC - INFO - Minya Wikipedia climate table present=True count=1
+2026-12-11 09:33:24,677 UTC - INFO - INGESTION RUN STATS network_requests=0 cache_hits=30 raw_saved=0 raw_reused=30 manifest_hashes=123/123 missing=0 mismatched=0
+2026-12-11 09:33:24,677 UTC - INFO - Summary written to /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/ingestion_summary.csv
+2026-12-11 09:33:24,677 UTC - INFO - Ingestion completed successfully
+2026-12-11 10:06:27,866 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 10:06:28,005 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 10:06:28,128 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 10:06:28,232 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 10:06:28,379 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 10:06:28,523 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 10:06:28,625 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 10:06:28,742 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 10:06:28,844 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 10:06:28,963 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 10:06:29,021 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,079 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,137 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,195 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,255 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,314 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,372 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,433 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,491 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,550 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:06:29,776 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 10:10:27,137 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 10:10:27,269 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 10:10:27,394 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 10:10:27,499 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 10:10:27,644 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 10:10:27,786 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 10:10:27,888 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 10:10:28,005 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 10:10:28,109 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 10:10:28,225 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 10:10:28,282 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,340 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,397 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,457 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,515 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,574 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,631 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,689 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,747 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:28,805 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:10:29,021 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 12:55:57,195 UTC - INFO - Regenerated coverage from cache; manifest unchanged (e36226692ca8ccb6f31a34657f0efbecf9c77bdd5deb46b11dd83295c9f539a3)
+2026-12-11 10:56:26,189 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 10:56:26,323 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 10:56:26,459 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 10:56:26,565 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 10:56:26,711 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 10:56:26,856 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 10:56:26,958 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 10:56:27,075 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 10:56:27,177 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 10:56:27,294 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 10:56:27,353 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,412 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,470 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,528 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,588 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,645 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,704 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,765 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,825 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:27,883 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 10:56:28,106 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 11:04:17,869 UTC - INFO - Starting OFFLINE Wikipedia scraping from cached HTML
+2026-12-11 11:04:18,109 UTC - INFO - Cairo: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,268 UTC - INFO - Alexandria: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,422 UTC - INFO - Aswan: selected table 7 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,489 UTC - INFO - Hurghada: selected table 2 period=1991–2020; other_tables=1
+2026-12-11 11:04:18,542 UTC - INFO - Mersa Matruh: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,613 UTC - INFO - Siwa: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,661 UTC - INFO - Dakhla: selected table 2 period=not stated; other_tables=0
+2026-12-11 11:04:18,707 UTC - INFO - Kharga: selected table 8 period=2000–2020; other_tables=0
+2026-12-11 11:04:18,764 UTC - INFO - El Arish: selected table 2 period=not stated; other_tables=0
+2026-12-11 11:04:18,819 UTC - INFO - Minya: selected table 9 period=1991–2020; other_tables=0
+2026-12-11 11:04:18,838 UTC - INFO - Scraping complete: monthly_rows=120 rejected=0
+2026-12-11 11:39:51,132 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-11 11:39:51,747 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-11 11:41:07,594 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-11 11:41:08,307 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-11 12:00:29,733 UTC - INFO - Starting OFFLINE integration; inputs are limited to data/interim/
+2026-12-11 12:00:29,899 UTC - INFO - Integration complete: daily=27411 merged_daily=14610 monthly_comparison=228
+2026-12-11 12:01:09,066 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-11 12:01:09,135 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-11 12:03:24,237 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-11 12:03:24,305 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-11 12:53:25,908 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 12:55:10,342 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 12:55:10,924 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-11 12:55:11,071 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-11 12:55:11,235 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-11 12:55:11,351 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-11 12:55:11,599 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-11 12:55:11,704 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-11 12:55:11,708 UTC - INFO - Visualization complete: figures=6
+2026-12-11 13:13:22,451 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 13:13:22,947 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-11 13:13:23,087 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-11 13:13:23,240 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-11 13:13:23,354 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-11 13:13:23,597 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-11 13:13:23,695 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-11 13:13:23,696 UTC - INFO - Visualization complete: figures=6
+2026-12-11 13:23:12,634 UTC - INFO - PIPELINE START offline=True project=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history
+2026-12-11 13:23:13,040 UTC - INFO - Manifest verified: entries=123 files=123 mismatches=0
+2026-12-11 13:23:13,040 UTC - INFO - STAGE START cleaning
+2026-12-11 13:23:13,327 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 13:23:13,468 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 13:23:13,592 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 13:23:13,700 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 13:23:13,853 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 13:23:14,016 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 13:23:14,118 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 13:23:14,235 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 13:23:14,338 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 13:23:14,457 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 13:23:14,516 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,575 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,634 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,693 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,753 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,810 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,869 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,928 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:14,999 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:15,058 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:23:15,297 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 13:23:15,367 UTC - INFO - STAGE PASS cleaning
+2026-12-11 13:23:15,368 UTC - INFO - STAGE START scraping
+2026-12-11 13:23:15,733 UTC - INFO - Starting OFFLINE Wikipedia scraping from cached HTML
+2026-12-11 13:23:15,974 UTC - INFO - Cairo: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,132 UTC - INFO - Alexandria: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,285 UTC - INFO - Aswan: selected table 7 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,352 UTC - INFO - Hurghada: selected table 2 period=1991–2020; other_tables=1
+2026-12-11 13:23:16,406 UTC - INFO - Mersa Matruh: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,477 UTC - INFO - Siwa: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,524 UTC - INFO - Dakhla: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:23:16,571 UTC - INFO - Kharga: selected table 8 period=2000–2020; other_tables=0
+2026-12-11 13:23:16,629 UTC - INFO - El Arish: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:23:16,686 UTC - INFO - Minya: selected table 9 period=1991–2020; other_tables=0
+2026-12-11 13:23:16,710 UTC - INFO - Scraping complete: monthly_rows=120 rejected=0
+2026-12-11 13:23:16,860 UTC - INFO - STAGE PASS scraping
+2026-12-11 13:23:16,860 UTC - INFO - STAGE START transformation
+2026-12-11 13:23:17,165 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-11 13:23:17,810 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-11 13:23:17,865 UTC - INFO - STAGE PASS transformation
+2026-12-11 13:23:17,865 UTC - INFO - STAGE START integration
+2026-12-11 13:23:18,153 UTC - INFO - Starting OFFLINE integration; inputs are limited to data/interim/
+2026-12-11 13:23:18,301 UTC - INFO - Integration complete: daily=27411 merged_daily=14610 monthly_comparison=228
+2026-12-11 13:23:18,356 UTC - INFO - STAGE PASS integration
+2026-12-11 13:23:18,356 UTC - INFO - STAGE START validation
+2026-12-11 13:23:18,662 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-11 13:23:18,727 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-11 13:23:18,783 UTC - INFO - STAGE PASS validation
+2026-12-11 13:23:18,784 UTC - INFO - STAGE START visualization
+2026-12-11 13:23:19,317 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 13:23:19,825 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-11 13:23:19,966 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-11 13:23:20,121 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-11 13:23:20,231 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-11 13:23:20,472 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-11 13:23:20,569 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-11 13:23:20,606 UTC - INFO - Visualization complete: figures=6
+2026-12-11 13:23:20,719 UTC - INFO - STAGE PASS visualization
+2026-12-11 13:23:20,978 UTC - INFO - Raw integrity preserved: manifest_entries=123 files=244 manifest_sha256=e36226692ca8ccb6f31a34657f0efbecf9c77bdd5deb46b11dd83295c9f539a3
+2026-12-11 13:23:20,989 UTC - INFO - FINAL daily_climate.csv rows=27411 columns=7
+2026-12-11 13:23:20,989 UTC - INFO - FINAL monthly_comparison.csv rows=228 columns=24
+2026-12-11 13:23:20,989 UTC - INFO - PIPELINE PASS stages=6 final_datasets=2
+2026-12-11 13:25:41,175 UTC - INFO - PIPELINE START offline=True project=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history
+2026-12-11 13:25:41,426 UTC - INFO - Manifest verified: entries=123 files=123 mismatches=0
+2026-12-11 13:25:41,427 UTC - INFO - STAGE START cleaning
+2026-12-11 13:25:41,747 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 13:25:41,879 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 13:25:41,999 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 13:25:42,103 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 13:25:42,248 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 13:25:42,391 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 13:25:42,492 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 13:25:42,608 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 13:25:42,708 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 13:25:42,825 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 13:25:42,883 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:42,940 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:42,999 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,057 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,118 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,176 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,235 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,293 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,351 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,410 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:25:43,628 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 13:25:43,697 UTC - INFO - STAGE PASS cleaning
+2026-12-11 13:25:43,697 UTC - INFO - STAGE START scraping
+2026-12-11 13:25:44,013 UTC - INFO - Starting OFFLINE Wikipedia scraping from cached HTML
+2026-12-11 13:25:44,253 UTC - INFO - Cairo: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,417 UTC - INFO - Alexandria: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,574 UTC - INFO - Aswan: selected table 7 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,643 UTC - INFO - Hurghada: selected table 2 period=1991–2020; other_tables=1
+2026-12-11 13:25:44,698 UTC - INFO - Mersa Matruh: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,769 UTC - INFO - Siwa: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,816 UTC - INFO - Dakhla: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:25:44,862 UTC - INFO - Kharga: selected table 8 period=2000–2020; other_tables=0
+2026-12-11 13:25:44,920 UTC - INFO - El Arish: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:25:44,975 UTC - INFO - Minya: selected table 9 period=1991–2020; other_tables=0
+2026-12-11 13:25:44,995 UTC - INFO - Scraping complete: monthly_rows=120 rejected=0
+2026-12-11 13:25:45,128 UTC - INFO - STAGE PASS scraping
+2026-12-11 13:25:45,128 UTC - INFO - STAGE START transformation
+2026-12-11 13:25:45,385 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-11 13:25:45,997 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-11 13:25:46,051 UTC - INFO - STAGE PASS transformation
+2026-12-11 13:25:46,051 UTC - INFO - STAGE START integration
+2026-12-11 13:25:46,342 UTC - INFO - Starting OFFLINE integration; inputs are limited to data/interim/
+2026-12-11 13:25:46,501 UTC - INFO - Integration complete: daily=27411 merged_daily=14610 monthly_comparison=228
+2026-12-11 13:25:46,560 UTC - INFO - STAGE PASS integration
+2026-12-11 13:25:46,560 UTC - INFO - STAGE START validation
+2026-12-11 13:25:46,838 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-11 13:25:46,898 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-11 13:25:46,952 UTC - INFO - STAGE PASS validation
+2026-12-11 13:25:46,952 UTC - INFO - STAGE START visualization
+2026-12-11 13:25:47,444 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 13:25:47,937 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-11 13:25:48,082 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-11 13:25:48,235 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-11 13:25:48,350 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-11 13:25:48,598 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-11 13:25:48,697 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-11 13:25:48,699 UTC - INFO - Visualization complete: figures=6
+2026-12-11 13:25:48,804 UTC - INFO - STAGE PASS visualization
+2026-12-11 13:25:49,055 UTC - INFO - Raw integrity preserved: manifest_entries=123 files=244 manifest_sha256=e36226692ca8ccb6f31a34657f0efbecf9c77bdd5deb46b11dd83295c9f539a3
+2026-12-11 13:25:49,067 UTC - INFO - FINAL daily_climate.csv rows=27411 columns=7
+2026-12-11 13:25:49,067 UTC - INFO - FINAL monthly_comparison.csv rows=228 columns=24
+2026-12-11 13:25:49,067 UTC - INFO - PIPELINE PASS stages=6 final_datasets=2
+2026-12-11 13:27:48,376 UTC - INFO - PIPELINE START offline=True project=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history
+2026-12-11 13:27:48,617 UTC - INFO - Manifest verified: entries=123 files=123 mismatches=0
+2026-12-11 13:27:48,617 UTC - INFO - STAGE START cleaning
+2026-12-11 13:27:48,920 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-11 13:27:49,052 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-11 13:27:49,174 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-11 13:27:49,278 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-11 13:27:49,425 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-11 13:27:49,567 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-11 13:27:49,669 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-11 13:27:49,787 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-11 13:27:49,891 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-11 13:27:50,007 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-11 13:27:50,065 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,124 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,182 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,241 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,300 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,359 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,417 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,476 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,534 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,593 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-11 13:27:50,809 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-11 13:27:50,875 UTC - INFO - STAGE PASS cleaning
+2026-12-11 13:27:50,875 UTC - INFO - STAGE START scraping
+2026-12-11 13:27:51,213 UTC - INFO - Starting OFFLINE Wikipedia scraping from cached HTML
+2026-12-11 13:27:51,448 UTC - INFO - Cairo: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:27:51,606 UTC - INFO - Alexandria: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:27:51,774 UTC - INFO - Aswan: selected table 7 period=1991–2020; other_tables=0
+2026-12-11 13:27:51,843 UTC - INFO - Hurghada: selected table 2 period=1991–2020; other_tables=1
+2026-12-11 13:27:51,898 UTC - INFO - Mersa Matruh: selected table 2 period=1991–2020; other_tables=0
+2026-12-11 13:27:51,970 UTC - INFO - Siwa: selected table 6 period=1991–2020; other_tables=0
+2026-12-11 13:27:52,017 UTC - INFO - Dakhla: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:27:52,069 UTC - INFO - Kharga: selected table 8 period=2000–2020; other_tables=0
+2026-12-11 13:27:52,128 UTC - INFO - El Arish: selected table 2 period=not stated; other_tables=0
+2026-12-11 13:27:52,184 UTC - INFO - Minya: selected table 9 period=1991–2020; other_tables=0
+2026-12-11 13:27:52,203 UTC - INFO - Scraping complete: monthly_rows=120 rejected=0
+2026-12-11 13:27:52,341 UTC - INFO - STAGE PASS scraping
+2026-12-11 13:27:52,341 UTC - INFO - STAGE START transformation
+2026-12-11 13:27:52,599 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-11 13:27:53,198 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-11 13:27:53,250 UTC - INFO - STAGE PASS transformation
+2026-12-11 13:27:53,251 UTC - INFO - STAGE START integration
+2026-12-11 13:27:53,525 UTC - INFO - Starting OFFLINE integration; inputs are limited to data/interim/
+2026-12-11 13:27:53,681 UTC - INFO - Integration complete: daily=27411 merged_daily=14610 monthly_comparison=228
+2026-12-11 13:27:53,735 UTC - INFO - STAGE PASS integration
+2026-12-11 13:27:53,735 UTC - INFO - STAGE START validation
+2026-12-11 13:27:54,022 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-11 13:27:54,101 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-11 13:27:54,158 UTC - INFO - STAGE PASS validation
+2026-12-11 13:27:54,158 UTC - INFO - STAGE START visualization
+2026-12-11 13:27:54,628 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-11 13:27:55,116 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-11 13:27:55,255 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-11 13:27:55,407 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-11 13:27:55,520 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-11 13:27:55,759 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-11 13:27:55,857 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-11 13:27:55,859 UTC - INFO - Visualization complete: figures=6
+2026-12-11 13:27:55,969 UTC - INFO - STAGE PASS visualization
+2026-12-11 13:27:56,220 UTC - INFO - Raw integrity preserved: manifest_entries=123 files=244 manifest_sha256=e36226692ca8ccb6f31a34657f0efbecf9c77bdd5deb46b11dd83295c9f539a3
+2026-12-11 13:27:56,232 UTC - INFO - FINAL daily_climate.csv rows=27411 columns=7
+2026-12-11 13:27:56,232 UTC - INFO - FINAL monthly_comparison.csv rows=228 columns=24
+2026-12-11 13:27:56,232 UTC - INFO - PIPELINE PASS stages=6 final_datasets=2
+2026-12-12 08:42:48,940 UTC - INFO - Found 23 Egyptian stations from station list
+2026-12-12 08:50:25,181 UTC - INFO - Found 23 Egyptian stations from station list
+2026-12-12 08:50:27,173 UTC - INFO - Found 68 inventory entries for Egyptian stations
+2026-12-12 08:50:27,554 UTC - INFO - Regenerated coverage from cache; manifest unchanged (6dd7f49314610c9f03afa09d1d74db1454b7b355de032f3e3c1f2d0154dbebae)
+2026-12-12 06:51:18,616 UTC - INFO - PIPELINE START offline=True project=/mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history
+2026-12-12 06:51:19,009 UTC - INFO - Manifest verified: entries=105 files=105 mismatches=0
+2026-12-12 06:51:19,009 UTC - INFO - STAGE START cleaning
+2026-12-12 06:51:19,281 UTC - INFO - Starting OFFLINE cleaning; inputs are limited to data/raw/
+2026-12-12 06:51:19,418 UTC - INFO - NOAA cleaned Alexandria: raw_daily_rows=21198 accepted_slots=2426 rejected_slots=1957
+2026-12-12 06:51:19,543 UTC - INFO - NOAA cleaned Aswan: raw_daily_rows=20117 accepted_slots=2582 rejected_slots=1786
+2026-12-12 06:51:19,649 UTC - INFO - NOAA cleaned Hurghada: raw_daily_rows=12917 accepted_slots=2537 rejected_slots=1846
+2026-12-12 06:51:19,797 UTC - INFO - NOAA cleaned Mersa Matruh: raw_daily_rows=30452 accepted_slots=2585 rejected_slots=1795
+2026-12-12 06:51:19,939 UTC - INFO - NOAA cleaned Siwa: raw_daily_rows=28234 accepted_slots=2940 rejected_slots=1437
+2026-12-12 06:51:20,041 UTC - INFO - NOAA cleaned Dakhla: raw_daily_rows=12981 accepted_slots=2877 rejected_slots=1335
+2026-12-12 06:51:20,158 UTC - INFO - NOAA cleaned Kharga: raw_daily_rows=17525 accepted_slots=2947 rejected_slots=1394
+2026-12-12 06:51:20,262 UTC - INFO - NOAA cleaned El Arish: raw_daily_rows=12109 accepted_slots=2708 rejected_slots=1660
+2026-12-12 06:51:20,380 UTC - INFO - NOAA cleaned Minya: raw_daily_rows=17616 accepted_slots=2973 rejected_slots=1407
+2026-12-12 06:51:20,444 UTC - INFO - Open-Meteo cleaned Cairo: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,503 UTC - INFO - Open-Meteo cleaned Alexandria: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,562 UTC - INFO - Open-Meteo cleaned Aswan: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,620 UTC - INFO - Open-Meteo cleaned Hurghada: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,681 UTC - INFO - Open-Meteo cleaned Mersa Matruh: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,741 UTC - INFO - Open-Meteo cleaned Siwa: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,800 UTC - INFO - Open-Meteo cleaned Dakhla: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,859 UTC - INFO - Open-Meteo cleaned Kharga: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,919 UTC - INFO - Open-Meteo cleaned El Arish: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:20,978 UTC - INFO - Open-Meteo cleaned Minya: raw_daily_rows=1461 accepted_slots=4383 rejected_slots=0
+2026-12-12 06:51:21,233 UTC - INFO - Cleaning complete: all reconciliation differences are zero; outputs written
+2026-12-12 06:51:21,292 UTC - INFO - STAGE PASS cleaning
+2026-12-12 06:51:21,292 UTC - INFO - STAGE START scraping
+2026-12-12 06:51:21,611 UTC - INFO - Starting OFFLINE Wikipedia scraping from cached HTML
+2026-12-12 06:51:21,853 UTC - INFO - Cairo: selected table 2 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,012 UTC - INFO - Alexandria: selected table 6 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,163 UTC - INFO - Aswan: selected table 7 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,229 UTC - INFO - Hurghada: selected table 2 period=1991–2020; other_tables=1
+2026-12-12 06:51:22,284 UTC - INFO - Mersa Matruh: selected table 2 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,355 UTC - INFO - Siwa: selected table 6 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,401 UTC - INFO - Dakhla: selected table 2 period=not stated; other_tables=0
+2026-12-12 06:51:22,448 UTC - INFO - Kharga: selected table 8 period=2000–2020; other_tables=0
+2026-12-12 06:51:22,505 UTC - INFO - El Arish: selected table 2 period=not stated; other_tables=0
+2026-12-12 06:51:22,560 UTC - INFO - Minya: selected table 9 period=1991–2020; other_tables=0
+2026-12-12 06:51:22,578 UTC - INFO - Scraping complete: monthly_rows=120 rejected=0
+2026-12-12 06:51:22,726 UTC - INFO - STAGE PASS scraping
+2026-12-12 06:51:22,726 UTC - INFO - STAGE START transformation
+2026-12-12 06:51:23,000 UTC - INFO - Starting OFFLINE transformation; inputs are limited to data/interim/
+2026-12-12 06:51:23,699 UTC - INFO - Transformation complete: monthly=912 yearly=76 hot_day_rows=76 climatology=228
+2026-12-12 06:51:23,756 UTC - INFO - STAGE PASS transformation
+2026-12-12 06:51:23,756 UTC - INFO - STAGE START integration
+2026-12-12 06:51:24,063 UTC - INFO - Starting OFFLINE integration; inputs are limited to data/interim/
+2026-12-12 06:51:24,211 UTC - INFO - Integration complete: daily=27411 merged_daily=14610 monthly_comparison=228
+2026-12-12 06:51:24,268 UTC - INFO - STAGE PASS integration
+2026-12-12 06:51:24,268 UTC - INFO - STAGE START validation
+2026-12-12 06:51:24,552 UTC - INFO - Starting OFFLINE validation; no data will be modified
+2026-12-12 06:51:24,631 UTC - INFO - Validation complete: 11/11 checks passed
+2026-12-12 06:51:24,683 UTC - INFO - STAGE PASS validation
+2026-12-12 06:51:24,683 UTC - INFO - STAGE START visualization
+2026-12-12 06:51:25,153 UTC - INFO - Starting OFFLINE visualization with pandas plotting
+2026-12-12 06:51:25,695 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/yearly_tmax_openmeteo.png
+2026-12-12 06:51:25,840 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/hot_days_cairo_aswan.png
+2026-12-12 06:51:26,000 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/cairo_monthly_tmax_comparison.png
+2026-12-12 06:51:26,112 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/missing_share_before_after.png
+2026-12-12 06:51:26,357 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/noaa_tmax_before_after_histograms.png
+2026-12-12 06:51:26,454 UTC - INFO - Saved figure /mnt/0E86EDA286ED8A93/HNU/Projects 4th HNU/DATA WRANGLING V2/team_11_egyptian_cities_climate_history/reports/figures/daily_merge_match_counts.png
+2026-12-12 06:51:26,456 UTC - INFO - Visualization complete: figures=6
+2026-12-12 06:51:26,562 UTC - INFO - STAGE PASS visualization
+2026-12-12 06:51:26,793 UTC - INFO - Raw integrity preserved: manifest_entries=105 files=106 manifest_sha256=6dd7f49314610c9f03afa09d1d74db1454b7b355de032f3e3c1f2d0154dbebae
+2026-12-12 06:51:26,804 UTC - INFO - FINAL daily_climate.csv rows=27411 columns=7
+2026-12-12 06:51:26,805 UTC - INFO - FINAL monthly_comparison.csv rows=228 columns=24
+2026-12-12 06:51:26,805 UTC - INFO - PIPELINE PASS stages=6 final_datasets=2
+2026-12-12 08:53:52,428 UTC - INFO - Found 23 Egyptian stations from station list
+2026-12-12 08:53:54,397 UTC - INFO - Found 68 inventory entries for Egyptian stations
+2026-12-12 08:53:54,750 UTC - INFO - Regenerated coverage from cache; manifest unchanged (6dd7f49314610c9f03afa09d1d74db1454b7b355de032f3e3c1f2d0154dbebae)
