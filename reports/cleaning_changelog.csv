@@ -1,0 +1,15 @@
+step,column,rule,rows_affected,before_example,after_example
+period_filter,date,Keep 2005-01-01 through 2008-12-31; invalid dates rejected,660077,station daily row,in-period element slots
+unused_elements,SNWD/TAVG and other non-target elements,Count as unused; do not merge into target columns,14525,TAVG/SNWD,excluded
+unit_conversion,tmax_c/tmin_c/rain_mm,NOAA tenths of °C/mm divided by 10; Open-Meteo native °C/mm unchanged,24575,TMAX=214; PRCP=8,tmax_c=21.4; rain_mm=0.8
+reshape,city/date/tmax_c/tmin_c/rain_mm,Pivot accepted long observations; no synthetic dates or filled values,27411,one element per observation,one row per city/date/source
+reject,all target elements,NOAA: duplicate_date; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,NOAA: invalid_date; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,NOAA: invalid_numeric_value; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,NOAA: missing_value; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,14602,raw element slot,data/rejected with reject_reason
+reject,all target elements,NOAA: nonempty_qflag; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,15,raw element slot,data/rejected with reject_reason
+reject,all target elements,Open-Meteo: duplicate_date; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,Open-Meteo: invalid_date; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,Open-Meteo: invalid_numeric_value; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,Open-Meteo: missing_value; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
+reject,all target elements,Open-Meteo: nonempty_qflag; mutually exclusive reason precedence invalid_date > duplicate_date > nonempty_qflag > missing_value > invalid_numeric_value,0,raw element slot,data/rejected with reject_reason
