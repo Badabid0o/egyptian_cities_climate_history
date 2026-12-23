@@ -1,0 +1,12 @@
+city,table_index,header,source_period,selected,selection_reason
+Cairo,2,"Climate data for Cairo ( Cairo International Airport ), 1991–2020 normals",1991–2020,yes,Only climate table with target rows; selected
+Alexandria,6,"Climate data for Alexandria ( El Nouzha Airport ), 1991–2020 normals, extremes 1957–present",1991–2020,yes,Only climate table with target rows; selected
+Aswan,7,"Climate data for Aswan (1991–2020, extremes 1918–present)",1991–2020,yes,Only climate table with target rows; selected
+Hurghada,2,"Climate data for Hurghada ( Hurghada International Airport ) 1991–2020 normals, extremes 1990–present",1991–2020,yes,Selected newer 1991–2020 Hurghada International Airport normals; did not blend with older 1961–1990 table
+Hurghada,3,Climate data for Hurghada 1961–1990,1961–1990,no,Retained for comparison only; older 1961–1990 period
+Mersa Matruh,2,"Climate data for Mersa Matruh ( Marsa Matruh International Airport ) 1991–2020 normals, extremes 1920–present",1991–2020,yes,Only climate table with target rows; selected
+Siwa,6,Climate data for Siwa Oasis (1991–2020 normals),1991–2020,yes,Only climate table with target rows; selected
+Dakhla,2,Climate data for Dakhla,,yes,Only climate table with target rows; selected
+Kharga,8,Climate data for Kharga (2000–2020),2000–2020,yes,Only climate table with target rows; selected
+El Arish,2,Climate data for Arish,,yes,Only climate table with target rows; selected
+Minya,9,Climate data for Minya (1991–2020),1991–2020,yes,Only climate table with target rows; selected
