@@ -1,0 +1,229 @@
+source,city,year,column,expected_days,accepted_days,absent_from_file_days,present_but_not_accepted_days,total_unusable_days,flag_over_30,figure_use
+NOAA,Alexandria,2005,tmax_c,365,293,0,72,72,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2005,tmin_c,365,251,0,114,114,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2005,rain_mm,365,202,0,163,163,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Alexandria,2006,tmax_c,365,300,0,65,65,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2006,tmin_c,365,233,0,132,132,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2006,rain_mm,365,41,0,324,324,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Alexandria,2007,tmax_c,365,306,0,59,59,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2007,tmin_c,365,183,0,182,182,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2007,rain_mm,365,49,0,316,316,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Alexandria,2008,tmax_c,366,303,0,63,63,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2008,tmin_c,366,216,0,150,150,True,exclude_noaa_low_coverage
+NOAA,Alexandria,2008,rain_mm,366,49,0,317,317,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Aswan,2005,tmax_c,365,309,1,55,56,True,exclude_noaa_low_coverage
+NOAA,Aswan,2005,tmin_c,365,288,1,76,77,True,exclude_noaa_low_coverage
+NOAA,Aswan,2005,rain_mm,365,194,1,170,171,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Aswan,2006,tmax_c,365,310,0,55,55,True,exclude_noaa_low_coverage
+NOAA,Aswan,2006,tmin_c,365,294,0,71,71,True,exclude_noaa_low_coverage
+NOAA,Aswan,2006,rain_mm,365,1,0,364,364,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Aswan,2007,tmax_c,365,309,0,56,56,True,exclude_noaa_low_coverage
+NOAA,Aswan,2007,tmin_c,365,292,0,73,73,True,exclude_noaa_low_coverage
+NOAA,Aswan,2007,rain_mm,365,0,0,365,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Aswan,2008,tmax_c,366,304,4,58,62,True,exclude_noaa_low_coverage
+NOAA,Aswan,2008,tmin_c,366,278,4,84,88,True,exclude_noaa_low_coverage
+NOAA,Aswan,2008,rain_mm,366,3,4,359,363,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Hurghada,2005,tmax_c,365,287,0,78,78,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2005,tmin_c,365,295,0,70,70,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2005,rain_mm,365,195,0,170,170,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Hurghada,2006,tmax_c,365,282,0,83,83,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2006,tmin_c,365,288,0,77,77,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2006,rain_mm,365,0,0,365,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Hurghada,2007,tmax_c,365,297,0,68,68,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2007,tmin_c,365,276,0,89,89,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2007,rain_mm,365,2,0,363,363,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Hurghada,2008,tmax_c,366,308,0,58,58,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2008,tmin_c,366,307,0,59,59,True,exclude_noaa_low_coverage
+NOAA,Hurghada,2008,rain_mm,366,0,0,366,366,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Mersa Matruh,2005,tmax_c,365,310,0,55,55,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2005,tmin_c,365,256,0,109,109,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2005,rain_mm,365,209,0,156,156,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Mersa Matruh,2006,tmax_c,365,312,1,52,53,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2006,tmin_c,365,234,1,130,131,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2006,rain_mm,365,46,1,318,319,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Mersa Matruh,2007,tmax_c,365,311,0,54,54,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2007,tmin_c,365,245,0,120,120,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2007,rain_mm,365,51,0,314,314,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Mersa Matruh,2008,tmax_c,366,310,0,56,56,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2008,tmin_c,366,261,0,105,105,True,exclude_noaa_low_coverage
+NOAA,Mersa Matruh,2008,rain_mm,366,40,0,326,326,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Siwa,2005,tmax_c,365,349,1,15,16,False,use_noaa
+NOAA,Siwa,2005,tmin_c,365,338,1,26,27,False,use_noaa
+NOAA,Siwa,2005,rain_mm,365,192,1,172,173,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Siwa,2006,tmax_c,365,348,0,17,17,False,use_noaa
+NOAA,Siwa,2006,tmin_c,365,329,0,36,36,True,exclude_noaa_low_coverage
+NOAA,Siwa,2006,rain_mm,365,0,0,365,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Siwa,2007,tmax_c,365,350,1,14,15,False,use_noaa
+NOAA,Siwa,2007,tmin_c,365,328,1,36,37,True,exclude_noaa_low_coverage
+NOAA,Siwa,2007,rain_mm,365,0,1,364,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Siwa,2008,tmax_c,366,356,0,10,10,False,use_noaa
+NOAA,Siwa,2008,tmin_c,366,348,0,18,18,False,use_noaa
+NOAA,Siwa,2008,rain_mm,366,2,0,364,364,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Dakhla,2005,tmax_c,365,334,19,12,31,True,exclude_noaa_low_coverage
+NOAA,Dakhla,2005,tmin_c,365,322,19,24,43,True,exclude_noaa_low_coverage
+NOAA,Dakhla,2005,rain_mm,365,193,19,153,172,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Dakhla,2006,tmax_c,365,315,37,13,50,True,exclude_noaa_low_coverage
+NOAA,Dakhla,2006,tmin_c,365,309,37,19,56,True,exclude_noaa_low_coverage
+NOAA,Dakhla,2006,rain_mm,365,0,37,328,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Dakhla,2007,tmax_c,365,358,1,6,7,False,use_noaa
+NOAA,Dakhla,2007,tmin_c,365,347,1,17,18,False,use_noaa
+NOAA,Dakhla,2007,rain_mm,365,0,1,364,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Dakhla,2008,tmax_c,366,353,0,13,13,False,use_noaa
+NOAA,Dakhla,2008,tmin_c,366,345,0,21,21,False,use_noaa
+NOAA,Dakhla,2008,rain_mm,366,1,0,365,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Kharga,2005,tmax_c,365,350,2,13,15,False,use_noaa
+NOAA,Kharga,2005,tmin_c,365,344,2,19,21,False,use_noaa
+NOAA,Kharga,2005,rain_mm,365,196,2,167,169,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Kharga,2006,tmax_c,365,349,0,16,16,False,use_noaa
+NOAA,Kharga,2006,tmin_c,365,345,0,20,20,False,use_noaa
+NOAA,Kharga,2006,rain_mm,365,0,0,365,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Kharga,2007,tmax_c,365,352,1,12,13,False,use_noaa
+NOAA,Kharga,2007,tmin_c,365,340,1,24,25,False,use_noaa
+NOAA,Kharga,2007,rain_mm,365,0,1,364,365,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Kharga,2008,tmax_c,366,340,11,15,26,False,use_noaa
+NOAA,Kharga,2008,tmin_c,366,331,11,24,35,True,exclude_noaa_low_coverage
+NOAA,Kharga,2008,rain_mm,366,0,11,355,366,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,El Arish,2005,tmax_c,365,341,1,23,24,False,use_noaa
+NOAA,El Arish,2005,tmin_c,365,283,1,81,82,True,exclude_noaa_low_coverage
+NOAA,El Arish,2005,rain_mm,365,197,1,167,168,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,El Arish,2006,tmax_c,365,338,0,27,27,False,use_noaa
+NOAA,El Arish,2006,tmin_c,365,273,0,92,92,True,exclude_noaa_low_coverage
+NOAA,El Arish,2006,rain_mm,365,30,0,335,335,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,El Arish,2007,tmax_c,365,332,4,29,33,True,exclude_noaa_low_coverage
+NOAA,El Arish,2007,tmin_c,365,264,4,97,101,True,exclude_noaa_low_coverage
+NOAA,El Arish,2007,rain_mm,365,29,4,332,336,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,El Arish,2008,tmax_c,366,344,0,22,22,False,use_noaa
+NOAA,El Arish,2008,tmin_c,366,246,0,120,120,True,exclude_noaa_low_coverage
+NOAA,El Arish,2008,rain_mm,366,31,0,335,335,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Minya,2005,tmax_c,365,350,0,15,15,False,use_noaa
+NOAA,Minya,2005,tmin_c,365,347,0,18,18,False,use_noaa
+NOAA,Minya,2005,rain_mm,365,196,0,169,169,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Minya,2006,tmax_c,365,348,0,17,17,False,use_noaa
+NOAA,Minya,2006,tmin_c,365,340,0,25,25,False,use_noaa
+NOAA,Minya,2006,rain_mm,365,4,0,361,361,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Minya,2007,tmax_c,365,349,1,15,16,False,use_noaa
+NOAA,Minya,2007,tmin_c,365,342,1,22,23,False,use_noaa
+NOAA,Minya,2007,rain_mm,365,1,1,363,364,True,exclude_noaa_use_openmeteo_for_rain
+NOAA,Minya,2008,tmax_c,366,352,0,14,14,False,use_noaa
+NOAA,Minya,2008,tmin_c,366,344,0,22,22,False,use_noaa
+NOAA,Minya,2008,rain_mm,366,0,0,366,366,True,exclude_noaa_use_openmeteo_for_rain
+Open-Meteo,Cairo,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Cairo,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Cairo,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Cairo,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Cairo,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Cairo,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Cairo,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Cairo,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Cairo,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Cairo,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Cairo,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Cairo,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Alexandria,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Alexandria,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Alexandria,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Alexandria,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Alexandria,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Alexandria,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Alexandria,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Alexandria,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Alexandria,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Alexandria,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Alexandria,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Alexandria,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Aswan,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Aswan,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Aswan,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Aswan,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Aswan,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Aswan,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Aswan,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Aswan,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Aswan,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Aswan,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Aswan,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Aswan,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Hurghada,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Hurghada,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Hurghada,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Hurghada,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Hurghada,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Hurghada,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Hurghada,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Hurghada,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Hurghada,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Hurghada,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Hurghada,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Hurghada,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Mersa Matruh,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Mersa Matruh,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Mersa Matruh,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Mersa Matruh,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Mersa Matruh,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Mersa Matruh,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Mersa Matruh,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Mersa Matruh,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Mersa Matruh,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Mersa Matruh,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Mersa Matruh,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Mersa Matruh,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Siwa,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Siwa,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Siwa,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Siwa,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Siwa,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Siwa,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Siwa,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Siwa,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Siwa,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Siwa,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Siwa,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Siwa,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Dakhla,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Dakhla,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Dakhla,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Dakhla,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Dakhla,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Dakhla,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Dakhla,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Dakhla,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Dakhla,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Dakhla,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Dakhla,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Dakhla,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Kharga,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Kharga,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Kharga,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Kharga,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Kharga,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Kharga,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Kharga,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Kharga,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Kharga,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Kharga,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Kharga,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Kharga,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,El Arish,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,El Arish,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,El Arish,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,El Arish,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,El Arish,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,El Arish,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,El Arish,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,El Arish,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,El Arish,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,El Arish,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,El Arish,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,El Arish,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Minya,2005,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Minya,2005,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Minya,2005,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Minya,2006,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Minya,2006,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Minya,2006,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Minya,2007,tmax_c,365,365,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Minya,2007,tmin_c,365,365,0,0,0,False,not_assigned
+Open-Meteo,Minya,2007,rain_mm,365,365,0,0,0,False,use_openmeteo_for_rain
+Open-Meteo,Minya,2008,tmax_c,366,366,0,0,0,False,use_openmeteo_for_hot_days
+Open-Meteo,Minya,2008,tmin_c,366,366,0,0,0,False,not_assigned
+Open-Meteo,Minya,2008,rain_mm,366,366,0,0,0,False,use_openmeteo_for_rain

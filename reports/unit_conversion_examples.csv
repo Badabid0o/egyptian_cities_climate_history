@@ -1,0 +1,75 @@
+source,city,element,raw_value,converted_value,unit_rule
+NOAA,Alexandria,TMAX,214,21.4,tenths -> divide by 10
+NOAA,Alexandria,TMIN,118,11.8,tenths -> divide by 10
+NOAA,Alexandria,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Aswan,TMAX,311,31.1,tenths -> divide by 10
+NOAA,Aswan,TMIN,137,13.7,tenths -> divide by 10
+NOAA,Aswan,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Hurghada,TMAX,264,26.4,tenths -> divide by 10
+NOAA,Hurghada,TMIN,120,12.0,tenths -> divide by 10
+NOAA,Hurghada,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Mersa Matruh,TMAX,195,19.5,tenths -> divide by 10
+NOAA,Mersa Matruh,TMIN,103,10.3,tenths -> divide by 10
+NOAA,Mersa Matruh,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Siwa,TMAX,226,22.6,tenths -> divide by 10
+NOAA,Siwa,TMIN,86,8.6,tenths -> divide by 10
+NOAA,Siwa,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Dakhla,TMAX,288,28.8,tenths -> divide by 10
+NOAA,Dakhla,TMIN,102,10.2,tenths -> divide by 10
+NOAA,Dakhla,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Kharga,TMAX,301,30.1,tenths -> divide by 10
+NOAA,Kharga,TMIN,136,13.6,tenths -> divide by 10
+NOAA,Kharga,PRCP,0,0.0,tenths -> divide by 10
+NOAA,El Arish,TMAX,238,23.8,tenths -> divide by 10
+NOAA,El Arish,TMIN,80,8.0,tenths -> divide by 10
+NOAA,El Arish,PRCP,0,0.0,tenths -> divide by 10
+NOAA,Minya,TMAX,217,21.7,tenths -> divide by 10
+NOAA,Minya,TMIN,82,8.2,tenths -> divide by 10
+NOAA,Minya,PRCP,0,0.0,tenths -> divide by 10
+Open-Meteo,Cairo,TMAX,23.3,23.3,native °C/mm; no scaling
+Open-Meteo,Cairo,TMIN,10.2,10.2,native °C/mm; no scaling
+Open-Meteo,Cairo,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Alexandria,TMAX,19.7,19.7,native °C/mm; no scaling
+Open-Meteo,Alexandria,TMIN,13.3,13.3,native °C/mm; no scaling
+Open-Meteo,Alexandria,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Aswan,TMAX,28.1,28.1,native °C/mm; no scaling
+Open-Meteo,Aswan,TMIN,13.8,13.8,native °C/mm; no scaling
+Open-Meteo,Aswan,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Hurghada,TMAX,24.5,24.5,native °C/mm; no scaling
+Open-Meteo,Hurghada,TMIN,15.9,15.9,native °C/mm; no scaling
+Open-Meteo,Hurghada,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Mersa Matruh,TMAX,18.1,18.1,native °C/mm; no scaling
+Open-Meteo,Mersa Matruh,TMIN,12.0,12.0,native °C/mm; no scaling
+Open-Meteo,Mersa Matruh,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Siwa,TMAX,19.4,19.4,native °C/mm; no scaling
+Open-Meteo,Siwa,TMIN,7.0,7.0,native °C/mm; no scaling
+Open-Meteo,Siwa,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Dakhla,TMAX,25.4,25.4,native °C/mm; no scaling
+Open-Meteo,Dakhla,TMIN,9.5,9.5,native °C/mm; no scaling
+Open-Meteo,Dakhla,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Kharga,TMAX,26.3,26.3,native °C/mm; no scaling
+Open-Meteo,Kharga,TMIN,10.1,10.1,native °C/mm; no scaling
+Open-Meteo,Kharga,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,El Arish,TMAX,20.3,20.3,native °C/mm; no scaling
+Open-Meteo,El Arish,TMIN,8.3,8.3,native °C/mm; no scaling
+Open-Meteo,El Arish,PRCP,0.0,0.0,native °C/mm; no scaling
+Open-Meteo,Minya,TMAX,24.9,24.9,native °C/mm; no scaling
+Open-Meteo,Minya,TMIN,11.1,11.1,native °C/mm; no scaling
+Open-Meteo,Minya,PRCP,0.0,0.0,native °C/mm; no scaling
+NOAA,Alexandria,PRCP,8,0.8,tenths -> divide by 10
+NOAA,Aswan,PRCP,61,6.1,tenths -> divide by 10
+NOAA,Hurghada,PRCP,701,70.1,tenths -> divide by 10
+NOAA,Mersa Matruh,PRCP,5,0.5,tenths -> divide by 10
+NOAA,Siwa,PRCP,8,0.8,tenths -> divide by 10
+NOAA,El Arish,PRCP,20,2.0,tenths -> divide by 10
+NOAA,Minya,PRCP,5,0.5,tenths -> divide by 10
+Open-Meteo,Cairo,PRCP,0.2,0.2,native mm; no scaling
+Open-Meteo,Alexandria,PRCP,0.6,0.6,native mm; no scaling
+Open-Meteo,Aswan,PRCP,0.3,0.3,native mm; no scaling
+Open-Meteo,Hurghada,PRCP,0.3,0.3,native mm; no scaling
+Open-Meteo,Mersa Matruh,PRCP,0.4,0.4,native mm; no scaling
+Open-Meteo,Siwa,PRCP,0.2,0.2,native mm; no scaling
+Open-Meteo,Dakhla,PRCP,0.2,0.2,native mm; no scaling
+Open-Meteo,Kharga,PRCP,0.2,0.2,native mm; no scaling
+Open-Meteo,El Arish,PRCP,1.2,1.2,native mm; no scaling
+Open-Meteo,Minya,PRCP,0.1,0.1,native mm; no scaling

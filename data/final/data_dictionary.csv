@@ -1,0 +1,32 @@
+dataset,column,data_type,unit,description,notes
+daily_climate.csv,city,string,,Configured Egyptian city name.,"Cairo, Alexandria, Aswan, Hurghada, Mersa Matruh, Siwa, Dakhla, Kharga, El Arish, or Minya"
+daily_climate.csv,date,date,,Calendar date of the daily observation in ISO YYYY-MM-DD format.,NOAA dates are station observation dates; Open-Meteo dates are GMT calendar dates
+daily_climate.csv,source,string,,Source dataset identifier.,NOAA or Open-Meteo
+daily_climate.csv,station_id,string,,NOAA GHCN-Daily station identifier associated with the city.,Blank for Open-Meteo
+daily_climate.csv,tmax_c,float,degrees Celsius,Accepted daily maximum air temperature.,Blank when missing or rejected; no imputation
+daily_climate.csv,tmin_c,float,degrees Celsius,Accepted daily minimum air temperature.,Blank when missing or rejected; no imputation
+daily_climate.csv,rain_mm,float,millimetres,Accepted daily precipitation or rain total.,Blank when missing or rejected; not zero-filled
+monthly_comparison.csv,city,string,,Configured city name.,One NOAA and/or Open-Meteo climatology row is compared with one Wikipedia row per city/month
+monthly_comparison.csv,month,string,,Calendar month abbreviation in chronological order.,Jan through Dec
+monthly_comparison.csv,source,string,,Source identifier for the 2005-2008 climatology values.,NOAA or Open-Meteo; Cairo has Open-Meteo only
+monthly_comparison.csv,_merge,string,,Pandas outer-merge provenance indicator.,both means all rows matched; left_only and right_only indicate unmatched records
+monthly_comparison.csv,tmax_c_2005_2008,float,degrees Celsius,Monthly climatology of accepted daily maximum temperature for 2005-2008.,Mean of available yearly monthly means; blank when no valid values
+monthly_comparison.csv,tmin_c_2005_2008,float,degrees Celsius,Monthly climatology of accepted daily minimum temperature for 2005-2008.,Mean of available yearly monthly means; blank when no valid values
+monthly_comparison.csv,rain_mm_2005_2008,float,millimetres,Monthly climatological rainfall for 2005-2008.,Mean of the yearly monthly rainfall totals; blank when no valid values
+monthly_comparison.csv,wikipedia_tmax_c,float,degrees Celsius,Wikipedia mean daily maximum temperature for the stated source period.,Parsed metric value from the climate table
+monthly_comparison.csv,wikipedia_tmin_c,float,degrees Celsius,Wikipedia mean daily minimum temperature for the stated source period.,Parsed metric value from the climate table
+monthly_comparison.csv,wikipedia_rain_mm,float,millimetres,Wikipedia average monthly precipitation for the stated source period.,Parsed metric value from the climate table
+monthly_comparison.csv,tmax_c_difference,float,degrees Celsius,Difference between the 2005-2008 maximum-temperature climatology and Wikipedia.,Calculated as tmax_c_2005_2008 minus wikipedia_tmax_c
+monthly_comparison.csv,tmin_c_difference,float,degrees Celsius,Difference between the 2005-2008 minimum-temperature climatology and Wikipedia.,Calculated as tmin_c_2005_2008 minus wikipedia_tmin_c
+monthly_comparison.csv,rain_mm_difference,float,millimetres,Difference between the 2005-2008 rainfall climatology and Wikipedia.,Calculated as rain_mm_2005_2008 minus wikipedia_rain_mm
+monthly_comparison.csv,tmax_n_valid_days,integer,days,Accepted TMAX observation days contributing to the 2005-2008 monthly climatology.,Summed across the years in the configured period
+monthly_comparison.csv,tmax_expected_days,integer,days,Expected calendar days for TMAX in the four-year climatology window.,Denominator for the TMAX coverage assessment
+monthly_comparison.csv,tmax_low_coverage,boolean,,Whether TMAX has no valid values or more than 30 unusable expected days.,Column-specific quality flag; must not be aggregated across columns
+monthly_comparison.csv,tmin_n_valid_days,integer,days,Accepted TMIN observation days contributing to the 2005-2008 monthly climatology.,Summed across the years in the configured period
+monthly_comparison.csv,tmin_expected_days,integer,days,Expected calendar days for TMIN in the four-year climatology window.,Denominator for the TMIN coverage assessment
+monthly_comparison.csv,tmin_low_coverage,boolean,,Whether TMIN has no valid values or more than 30 unusable expected days.,Column-specific quality flag; must not be aggregated across columns
+monthly_comparison.csv,rain_n_valid_days,integer,days,Accepted rain observation days contributing to the 2005-2008 monthly climatology.,Summed across the years in the configured period
+monthly_comparison.csv,rain_expected_days,integer,days,Expected calendar days for rain in the four-year climatology window.,Denominator for the rain coverage assessment
+monthly_comparison.csv,rain_low_coverage,boolean,,Whether rain has no valid values or more than 30 unusable expected days.,Column-specific quality flag; must not be aggregated across columns
+monthly_comparison.csv,source_period,string,,Normal or observation period printed in the Wikipedia climate-table header.,Blank when Wikipedia did not state a period
+monthly_comparison.csv,footnotes,string,,Footnote markers encountered while parsing the Wikipedia table.,Blank when no marker applies; values are retained as text

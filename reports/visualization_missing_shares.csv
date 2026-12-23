@@ -1,0 +1,4 @@
+column,before_missing_slots,after_missing_slots,denominator_slots,before_missing_share,after_missing_share
+TMAX,1375,1390,27759,4.95334846,5.00738499
+TMIN,2487,2487,27759,8.95925646,8.95925646
+PRCP,10995,10995,27759,39.60877553,39.60877553

@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Egypt climate dashboard built from the Team 11 Egyptian Cities Climate History outputs (2005–2008).">
+  <title>Nile Heat Atlas · Egypt Climate Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Decorative atmosphere layer -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb orb-a"></div>
+    <div class="ambient-orb orb-b"></div>
+    <div class="ambient-orb orb-c"></div>
+    <div class="ambient-grain"></div>
+  </div>
+
+  <!-- Inline icon sprite (no external requests) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/>
+        </g>
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20.5 14.4A8.8 8.8 0 0 1 9.6 3.5a8.8 8.8 0 1 0 10.9 10.9Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-partly" viewBox="0 0 24 24">
+        <circle cx="8.2" cy="8.2" r="3.2" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <path d="M8.2 2.2v1.4M2.2 8.2h1.4M3.9 3.9l1 1M12.5 3.9l-1 1M3.9 12.5l1-1"/>
+        </g>
+        <path d="M7.2 18.5h10.1a3.7 3.7 0 0 0 .5-7.4 5 5 0 0 0-9.4-1.5 4.5 4.5 0 0 0-1.2 8.9Z" fill="currentColor" opacity=".9"/>
+      </symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24">
+        <path d="M6.8 18.2h10.6a4 4 0 0 0 .5-8 5.4 5.4 0 0 0-10.2-1.6 4.9 4.9 0 0 0-.9 9.6Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-rain" viewBox="0 0 24 24">
+        <path d="M6.8 15.3h10.6a3.7 3.7 0 0 0 .5-7.4 5 5 0 0 0-9.4-1.5 4.5 4.5 0 0 0-1.7 8.9Z" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <path d="M8.2 18.2l-1 2.2M12.2 18.2l-1 2.2M16.2 18.2l-1 2.2"/>
+        </g>
+      </symbol>
+      <symbol id="i-wind" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M3 8.3h10.2a2.6 2.6 0 1 0-2.5-3.3"/>
+          <path d="M3 12.3h15.1a2.7 2.7 0 1 1-2.6 3.4"/>
+          <path d="M3 16.3h7.1a2.2 2.2 0 1 1-2.1 2.8"/>
+        </g>
+      </symbol>
+      <symbol id="i-mist" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M4 7.2h16M6 11.2h13M3.5 15.2h15.8M7 19.2h10"/>
+        </g>
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5Z" fill="currentColor"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></symbol>
+      <symbol id="i-compare" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M4 18V9M10 18V5M16 18v-7M22 18H2"/>
+        </g>
+      </symbol>
+      <symbol id="i-database" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="12" cy="5.5" rx="7" ry="3"/>
+          <path d="M5 5.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6M5 11.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>
+        </g>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 21s6.5-5.7 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15.3 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="10" r="2.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="topbar glass">
+    <a class="brand" href="#top" aria-label="Nile Heat Atlas home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img">
+          <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".45"/>
+          <circle cx="20" cy="18" r="6.2" fill="currentColor"/>
+          <path d="M4 29c5-3.2 10-3.2 15 0s11 3.2 17 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>
+          <path d="M20 4v4M6.5 10.5l2.8 2.8M33.5 10.5l-2.8 2.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-kicker">Nile Heat Atlas</span>
+        <span class="brand-sub">Egyptian Cities Climate History · 2005–2008</span>
+      </span>
+    </a>
+
+    <div class="topbar-status" aria-live="polite">
+      <span class="status-chip"><span class="status-dot" aria-hidden="true"></span><span id="topThemeChip">Golden hour · Clear</span></span>
+      <span class="status-chip quiet">Derived visuals labelled</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="btn ghost" id="openSummaryBtn" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg>
+        <span>Model &amp; data</span>
+      </button>
+      <button class="btn accent" id="openCompareBtn" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-compare"></use></svg>
+        <span>Compare cities</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <!-- HERO / ATMOSPHERE CONSOLE -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">Egypt · Climate Observatory · 2005—2008</p>
+        <h1 id="heroTitle">Ten cities.<br><em>One heat field.</em></h1>
+        <p class="lede">An executive atlas of observed daily climate across Egypt — and how four years of weather compare with long-term Wikipedia normals.</p>
+        <div class="hero-meta" aria-label="Dataset summary">
+          <span><b id="heroCities">10</b> cities</span>
+          <span><b id="heroDays">1,461</b> days</span>
+          <span><b id="heroRows">27,411</b> daily rows</span>
+          <span><b>3</b> sources</span>
+        </div>
+        <div class="hero-actions">
+          <button class="btn primary" id="heroMapBtn" type="button">Explore the heat map
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="hero-note">Fully offline · no backend · no external requests</span>
+        </div>
+      </div>
+
+      <article class="atmos-card glass" aria-label="Atmosphere preview and time-of-day controls">
+        <div class="atmos-head">
+          <div>
+            <p class="eyebrow">Atmosphere console <span class="tag derived">derived hourly view</span></p>
+            <h2 class="atmos-place"><span id="atmosCity">Aswan</span><span class="sep">·</span><span id="atmosDate">15 Jul 2008</span></h2>
+          </div>
+          <div class="phase-chip" id="phaseChip">
+            <svg class="icon" aria-hidden="true"><use id="phaseIconUse" href="#i-sun"></use></svg>
+            <span id="phaseLabel">Golden hour / Sunset</span>
+          </div>
+        </div>
+
+        <div class="atmos-main">
+          <div class="arc-wrap">
+            <svg id="arcSvg" viewBox="0 0 230 128" role="img" aria-label="Sun or moon arc showing progress through the day">
+              <defs>
+                <linearGradient id="arcGrad" x1="0" x2="1">
+                  <stop offset="0" stop-color="currentColor" stop-opacity=".15"/>
+                  <stop offset=".5" stop-color="currentColor" stop-opacity=".7"/>
+                  <stop offset="1" stop-color="currentColor" stop-opacity=".15"/>
+                </linearGradient>
+                <radialGradient id="orbGlow">
+                  <stop offset="0" stop-color="currentColor" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <line x1="12" y1="106" x2="218" y2="106" stroke="currentColor" stroke-opacity=".28" stroke-width="1"/>
+              <path d="M 20 106 A 95 95 0 0 1 210 106" fill="none" stroke="url(#arcGrad)" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+              <g class="arc-ticks" fill="currentColor" fill-opacity=".55">
+                <circle cx="20" cy="106" r="2"/><circle cx="115" cy="11" r="2"/><circle cx="210" cy="106" r="2"/>
+              </g>
+              <g id="arcOrb">
+                <circle id="arcOrbGlow" cx="115" cy="11" r="26" fill="url(#orbGlow)"/>
+                <circle id="arcOrbDot" cx="115" cy="11" r="7.5" fill="currentColor"/>
+              </g>
+            </svg>
+            <div class="arc-labels" aria-hidden="true"><span>06:00</span><span>12:00</span><span>18:00</span></div>
+          </div>
+
+          <div class="atmos-reading">
+            <div class="temp-line"><span id="hourTemp">40.1</span><span class="deg">°C</span></div>
+            <p class="temp-caption">Derived hourly temperature <span class="hint" title="Interpolated between each day's observed Tmin and Tmax. This is a visual approximation, not a measured hourly value.">?</span></p>
+            <div class="reading-pills">
+              <span class="pill">Tmax <b id="atmosTmax">42.3°</b></span>
+              <span class="pill">Tmin <b id="atmosTmin">26.4°</b></span>
+              <span class="pill">Rain <b id="atmosRain">0.0 mm</b></span>
+              <span class="pill condition-pill" id="atmosConditionPill">
+                <svg class="icon" aria-hidden="true"><use id="atmosConditionIcon" href="#i-sun"></use></svg><b id="atmosCondition">Clear skies</b>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="atmos-controls">
+          <div class="time-row">
+            <label for="timeSlider" class="sr-only">Time of day (hours)</label>
+            <span class="time-readout" id="timeReadout">16:00</span>
+            <input type="range" id="timeSlider" min="0" max="23" step="1" value="16" aria-label="Time of day">
+            <span class="time-end">23:00</span>
+          </div>
+          <div class="control-row">
+            <button class="btn icon-btn" id="timePlayBtn" type="button" aria-label="Play time-of-day animation" title="Play time-of-day animation">
+              <svg class="icon" aria-hidden="true"><use id="timePlayIcon" href="#i-play"></use></svg>
+            </button>
+            <div class="segmented" role="group" aria-label="Time preview mode">
+              <button type="button" id="timeLiveBtn" aria-pressed="false">Live clock</button>
+              <button type="button" id="timeManualBtn" aria-pressed="true">Manual</button>
+            </div>
+            <span class="mode-note" id="timeModeNote">Manual preview · scrub or play</span>
+          </div>
+        </div>
+        <p class="micro-note">Atmosphere shifts with time of day, temperature band and derived weather state. <span class="derived-label">Derived / Visualized</span></p>
+      </article>
+    </section>
+
+    <!-- KPI STRIP -->
+    <section class="kpi-strip" id="kpiStrip" aria-label="Key climate insights"></section>
+
+    <!-- MAP EXPLORER -->
+    <section class="map-section glass" id="mapSection" aria-labelledby="mapTitle">
+      <div class="section-head">
+        <div class="section-title-block">
+          <p class="eyebrow">01 · Spatial explorer</p>
+          <h2 id="mapTitle">Egypt heat field</h2>
+          <p class="section-sub">Click a city pin or zoom in to open its localized atmosphere. Heat fields are interpolated from city points; condition and wind layers are derived visual proxies.</p>
+        </div>
+        <div class="map-layer-controls">
+          <span class="control-label">Heat layer</span>
+          <div class="pill-group" id="layerPills" role="group" aria-label="Map heat layer">
+            <button type="button" data-layer="temp" aria-pressed="true">Temperature</button>
+            <button type="button" data-layer="anomaly">Anomaly vs normals</button>
+            <button type="button" data-layer="rain">Rain</button>
+            <button type="button" data-layer="wind">Derived wind</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-label">Condition filter <span class="derived-label">derived</span></div>
+        <div class="pill-group" id="filterPills" role="group" aria-label="Filter cities by derived condition">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="clear"><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg>Clear / hot</button>
+          <button type="button" data-filter="partly"><svg class="icon" aria-hidden="true"><use href="#i-partly"></use></svg>Partly cloudy</button>
+          <button type="button" data-filter="rainy"><svg class="icon" aria-hidden="true"><use href="#i-rain"></use></svg>Rainy</button>
+          <button type="button" data-filter="windy"><svg class="icon" aria-hidden="true"><use href="#i-wind"></use></svg>Windy</button>
+          <button type="button" data-filter="misty"><svg class="icon" aria-hidden="true"><use href="#i-mist"></use></svg>Misty / hazy</button>
+        </div>
+        <span class="filter-count" id="filterCount">10 of 10 cities shown</span>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-wrap">
+          <div class="map-toolbar">
+            <div class="map-date-badge"><span class="dot" aria-hidden="true"></span><span id="mapDateLabel">15 Jul 2008</span></div>
+            <div class="map-zoom-controls" role="group" aria-label="Map zoom controls">
+              <button type="button" id="zoomInBtn" aria-label="Zoom in" title="Zoom in">+</button>
+              <button type="button" id="zoomOutBtn" aria-label="Zoom out" title="Zoom out">−</button>
+              <button type="button" id="zoomResetBtn" class="reset" aria-label="Reset map view" title="Reset map view">Reset</button>
+            </div>
+          </div>
+
+          <div class="map-stage" id="mapStage">
+            <svg id="egyptMap" viewBox="0 0 1000 930" role="application" aria-label="Interactive heat map of Egypt. Use the city buttons to select a city.">
+              <defs>
+                <filter id="heatBlur" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="52"/>
+                </filter>
+                <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="7" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="var(--land-a)"/>
+                  <stop offset="1" stop-color="var(--land-b)"/>
+                </linearGradient>
+                <radialGradient id="mapVignette" cx="50%" cy="45%" r="70%">
+                  <stop offset="0" stop-color="var(--map-glow)" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="var(--map-bg)" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <rect x="0" y="0" width="1000" height="930" fill="var(--map-bg)"/>
+              <rect x="0" y="0" width="1000" height="930" fill="url(#mapVignette)"/>
+              <g id="mapGrid" class="map-grid" aria-hidden="true"></g>
+              <g id="mapWorld">
+                <path id="egyptLand" class="egypt-land" d="" fill="url(#landGrad)"/>
+                <g id="nileGroup" class="nile-group" aria-hidden="true"></g>
+                <g class="map-labels" aria-hidden="true">
+                  <text x="345" y="35" class="water-label">MEDITERRANEAN SEA</text>
+                  <text x="865" y="670" class="water-label" transform="rotate(-67 865 670)">RED SEA</text>
+                  <text x="120" y="470" class="region-label">WESTERN DESERT</text>
+                  <text x="585" y="450" class="region-label">EASTERN DESERT</text>
+                  <text x="695" y="185" class="region-label">SINAI</text>
+                </g>
+                <g id="heatLayer" class="heat-layer" filter="url(#heatBlur)" aria-hidden="true"></g>
+                <g id="cityLayer" class="city-layer"></g>
+              </g>
+            </svg>
+
+            <div id="mapTooltip" class="map-tooltip" role="tooltip" hidden></div>
+
+            <div class="map-legend" aria-live="polite">
+              <div class="legend-head"><span id="legendTitle">Daily Tmax</span><span class="derived-label" id="legendDerived">observed</span></div>
+              <div class="legend-bar" id="legendBar"></div>
+              <div class="legend-ends"><span id="legendMin">10°C</span><span id="legendMax">47°C</span></div>
+            </div>
+            <div class="map-compass" aria-hidden="true"><span>N</span></div>
+            <div class="map-source">Open-Meteo daily · selected date</div>
+          </div>
+          <p class="map-caption" id="mapCaption">Heat colour shows observed daily Tmax for 15 Jul 2008. Hover a city for values; click to zoom into its localized scene.</p>
+        </div>
+
+        <aside class="scene-panel" aria-label="Localized weather scene">
+          <div class="scene-head">
+            <div>
+              <p class="eyebrow">Localized scene <span class="derived-label">derived</span></p>
+              <h3 id="sceneCity">Aswan</h3>
+              <p id="sceneSub">Golden hour · 15 Jul 2008</p>
+            </div>
+            <button type="button" class="btn small" id="overviewBtn" hidden>← Egypt overview</button>
+          </div>
+
+          <div class="scene-canvas-wrap" id="sceneWrap">
+            <canvas id="sceneCanvas" aria-label="Derived animated weather scene for the selected city and time"></canvas>
+            <div class="scene-overlay">
+              <div class="scene-condition">
+                <svg class="icon scene-condition-icon" aria-hidden="true"><use id="sceneConditionIconUse" href="#i-sun"></use></svg>
+                <div>
+                  <b id="sceneCondition">Clear skies</b>
+                  <span id="sceneConditionNote">Derived from rain, diurnal range and day-to-day ΔT</span>
+                </div>
+              </div>
+              <span class="scene-badge">Derived / Visualized</span>
+            </div>
+          </div>
+
+          <div class="scene-stats">
+            <div><span>Tmax</span><b id="sceneTmax">—</b></div>
+            <div><span>Tmin</span><b id="sceneTmin">—</b></div>
+            <div><span>Rain</span><b id="sceneRain">—</b></div>
+            <div><span title="Rule-based proxy from day-to-day Tmax change and diurnal temperature range. Not a measured wind speed.">Wind proxy ?</span><b id="sceneWind">—</b></div>
+          </div>
+          <p class="scene-caption">No cloud, humidity or wind columns exist in the source data. Clouds, mist and wind current are derived visual approximations; wind direction is a visual drift convention.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline-section glass" id="timelineSection" aria-labelledby="timelineTitle">
+      <div class="section-head">
+        <div class="section-title-block">
+          <p class="eyebrow">02 · Animated timeline</p>
+          <h2 id="timelineTitle">Follow the 1,461-day record</h2>
+          <p class="section-sub">Scrub or play the full 2005–2008 daily series. Map colours, scenes, atmosphere and explorer highlights follow the selected date.</p>
+        </div>
+        <div class="timeline-actions">
+          <button class="btn icon-btn" id="datePlayBtn" type="button" aria-label="Play timeline" title="Play timeline">
+            <svg class="icon" aria-hidden="true"><use id="datePlayIcon" href="#i-play"></use></svg>
+          </button>
+          <div class="date-readout">
+            <b id="timelineDate">15 Jul 2008</b>
+            <span id="timelineDay">Day 1,292 of 1,461</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-slider-wrap">
+        <label class="sr-only" for="dateSlider">Date in 2005 to 2008</label>
+        <input type="range" id="dateSlider" min="0" max="1460" step="1" value="1292">
+        <div class="timeline-ticks" aria-hidden="true">
+          <span>2005</span><span>2006</span><span>2007</span><span>2008</span>
+        </div>
+      </div>
+
+      <div class="sparkline-wrap">
+        <svg id="sparklineSvg" viewBox="0 0 1000 190" role="img" aria-label="Daily Tmax history for the selected city"></svg>
+        <div id="sparkTooltip" class="chart-tooltip" hidden></div>
+      </div>
+      <p class="timeline-note">Open-Meteo daily Tmax for <b id="sparkCity">Aswan</b>. Click the curve to jump to any day. <span class="derived-label">Observed daily data</span></p>
+    </section>
+
+    <!-- HISTORICAL VS REFERENCE EXPLORER -->
+    <section class="explorer-section glass" id="explorerSection" aria-labelledby="explorerTitle">
+      <div class="section-head">
+        <div class="section-title-block">
+          <p class="eyebrow">03 · Observed vs reference</p>
+          <h2 id="explorerTitle">Historical vs. outlook baseline</h2>
+          <p class="section-sub">2005–2008 monthly climatology against long-term Wikipedia normals. No trained forecast file exists in the project outputs — normals are the reference baseline and gaps are descriptive anomalies.</p>
+        </div>
+        <div class="explorer-controls">
+          <div class="segmented" id="explorerSource" role="group" aria-label="Monthly source">
+            <button type="button" data-source="Open-Meteo" aria-pressed="true">Open-Meteo</button>
+            <button type="button" data-source="NOAA" aria-pressed="false">NOAA</button>
+          </div>
+          <div class="segmented" id="explorerMetric" role="group" aria-label="Monthly metric">
+            <button type="button" data-metric="tmax" aria-pressed="true">Tmax</button>
+            <button type="button" data-metric="tmin" aria-pressed="false">Tmin</button>
+            <button type="button" data-metric="rain" aria-pressed="false">Rain</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="explorer-grid">
+        <div class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h3 id="monthlyChartTitle">Aswan · Monthly Tmax</h3>
+              <p id="monthlyChartSub">Observed 2005–2008 vs Wikipedia normals</p>
+            </div>
+            <div class="chart-legend">
+              <span><i class="swatch observed"></i>Observed 2005–2008</span>
+              <span><i class="swatch reference"></i>Wikipedia normals</span>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <svg id="monthlyChart" viewBox="0 0 820 320" role="img" aria-label="Monthly observed versus Wikipedia normal comparison chart"></svg>
+            <div id="monthlyTooltip" class="chart-tooltip" hidden></div>
+          </div>
+          <div class="chart-foot">
+            <span id="explorerNote">Observed and reference values are shown side by side; gaps are descriptive.</span>
+            <span class="derived-label">Anomaly = observed − normals</span>
+          </div>
+        </div>
+
+        <aside class="ledger-card">
+          <div class="ledger-head">
+            <div>
+              <p class="eyebrow">City ledger</p>
+              <h3 id="ledgerCity">Aswan</h3>
+            </div>
+            <span class="tag">Open-Meteo primary</span>
+          </div>
+          <div class="ledger-grid" id="ledgerStats"></div>
+          <div class="hot-days-card">
+            <div class="subhead">
+              <h4>Days above 40 °C</h4>
+              <span class="derived-label">hot_days_per_year.csv</span>
+            </div>
+            <div class="hot-bars" id="hotDaysBars"></div>
+          </div>
+          <p class="bias-note" id="biasNote"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MODEL & DATA SUMMARY -->
+    <details class="summary-section glass" id="dataSummary">
+      <summary>
+        <span class="summary-summary-left">
+          <span class="summary-icon" aria-hidden="true"><svg class="icon"><use href="#i-database"></use></svg></span>
+          <span>
+            <span class="eyebrow">Model &amp; data summary</span>
+            <strong>Files, coverage, validation and derived-field disclosures</strong>
+          </span>
+        </span>
+        <span class="summary-chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="summary-body" id="summaryBody"></div>
+    </details>
+
+    <footer class="footer">
+      <span>Built from Team 11 · Egyptian Cities Climate History outputs (2005–2008).</span>
+      <span>Offline static demo · no backend · no external requests · derived visuals labelled throughout.</span>
+    </footer>
+  </main>
+
+  <!-- CITY COMPARISON DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="compare-drawer" id="compareDrawer" role="dialog" aria-modal="true" aria-labelledby="compareTitle" aria-hidden="true">
+    <header class="drawer-head">
+      <div>
+        <p class="eyebrow">City comparison</p>
+        <h2 id="compareTitle">Compare up to three cities</h2>
+      </div>
+      <button type="button" class="btn icon-btn" id="closeCompareBtn" aria-label="Close comparison">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </header>
+    <p class="drawer-sub">Monthly Open-Meteo Tmax (2005–2008) as solid lines, with Wikipedia normals as dashed references. Pick up to three cities.</p>
+    <div class="compare-picker" id="comparePicker"></div>
+    <div class="compare-chart-wrap">
+      <svg id="compareChart" viewBox="0 0 760 330" role="img" aria-label="Comparison chart of monthly Tmax for selected cities"></svg>
+    </div>
+    <div class="compare-legend" id="compareLegend"></div>
+    <div class="table-wrap">
+      <table class="compare-table" id="compareTable">
+        <thead>
+          <tr><th>City</th><th>Mean Tmax</th><th>Wikipedia</th><th>Gap</th><th>Total rain</th><th>Hot days/yr</th></tr>
+        </thead>
+        <tbody id="compareTableBody"></tbody>
+      </table>
+    </div>
+    <p class="drawer-note">Gaps compare 2005–2008 observations with long-term normals; periods differ, so read them as descriptive context, not like-for-like forecasts.</p>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

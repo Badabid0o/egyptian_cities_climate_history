@@ -1,0 +1,77 @@
+city,source,year,hot_day_threshold_c,hot_days,tmax_n_valid_days,tmax_expected_days,tmax_low_coverage
+Alexandria,NOAA,2005,40.000000,0,293,365,True
+Alexandria,NOAA,2006,40.000000,0,300,365,True
+Alexandria,NOAA,2007,40.000000,0,306,365,True
+Alexandria,NOAA,2008,40.000000,1,303,366,True
+Alexandria,Open-Meteo,2005,40.000000,0,365,365,False
+Alexandria,Open-Meteo,2006,40.000000,0,365,365,False
+Alexandria,Open-Meteo,2007,40.000000,0,365,365,False
+Alexandria,Open-Meteo,2008,40.000000,0,366,366,False
+Aswan,NOAA,2005,40.000000,89,309,365,True
+Aswan,NOAA,2006,40.000000,103,310,365,True
+Aswan,NOAA,2007,40.000000,100,309,365,True
+Aswan,NOAA,2008,40.000000,118,304,366,True
+Aswan,Open-Meteo,2005,40.000000,78,365,365,False
+Aswan,Open-Meteo,2006,40.000000,65,365,365,False
+Aswan,Open-Meteo,2007,40.000000,60,365,365,False
+Aswan,Open-Meteo,2008,40.000000,74,366,366,False
+Cairo,Open-Meteo,2005,40.000000,2,365,365,False
+Cairo,Open-Meteo,2006,40.000000,2,365,365,False
+Cairo,Open-Meteo,2007,40.000000,12,365,365,False
+Cairo,Open-Meteo,2008,40.000000,3,366,366,False
+Dakhla,NOAA,2005,40.000000,55,334,365,True
+Dakhla,NOAA,2006,40.000000,58,315,365,True
+Dakhla,NOAA,2007,40.000000,57,358,365,False
+Dakhla,NOAA,2008,40.000000,91,353,366,False
+Dakhla,Open-Meteo,2005,40.000000,27,365,365,False
+Dakhla,Open-Meteo,2006,40.000000,22,365,365,False
+Dakhla,Open-Meteo,2007,40.000000,24,365,365,False
+Dakhla,Open-Meteo,2008,40.000000,15,366,366,False
+El Arish,NOAA,2005,40.000000,0,341,365,False
+El Arish,NOAA,2006,40.000000,0,338,365,False
+El Arish,NOAA,2007,40.000000,3,332,365,True
+El Arish,NOAA,2008,40.000000,3,344,366,False
+El Arish,Open-Meteo,2005,40.000000,0,365,365,False
+El Arish,Open-Meteo,2006,40.000000,0,365,365,False
+El Arish,Open-Meteo,2007,40.000000,0,365,365,False
+El Arish,Open-Meteo,2008,40.000000,0,366,366,False
+Hurghada,NOAA,2005,40.000000,1,287,365,True
+Hurghada,NOAA,2006,40.000000,4,282,365,True
+Hurghada,NOAA,2007,40.000000,12,297,365,True
+Hurghada,NOAA,2008,40.000000,3,308,366,True
+Hurghada,Open-Meteo,2005,40.000000,0,365,365,False
+Hurghada,Open-Meteo,2006,40.000000,0,365,365,False
+Hurghada,Open-Meteo,2007,40.000000,1,365,365,False
+Hurghada,Open-Meteo,2008,40.000000,0,366,366,False
+Kharga,NOAA,2005,40.000000,73,350,365,False
+Kharga,NOAA,2006,40.000000,75,349,365,False
+Kharga,NOAA,2007,40.000000,80,352,365,False
+Kharga,NOAA,2008,40.000000,93,340,366,False
+Kharga,Open-Meteo,2005,40.000000,24,365,365,False
+Kharga,Open-Meteo,2006,40.000000,19,365,365,False
+Kharga,Open-Meteo,2007,40.000000,22,365,365,False
+Kharga,Open-Meteo,2008,40.000000,13,366,366,False
+Mersa Matruh,NOAA,2005,40.000000,0,310,365,True
+Mersa Matruh,NOAA,2006,40.000000,1,312,365,True
+Mersa Matruh,NOAA,2007,40.000000,0,311,365,True
+Mersa Matruh,NOAA,2008,40.000000,1,310,366,True
+Mersa Matruh,Open-Meteo,2005,40.000000,0,365,365,False
+Mersa Matruh,Open-Meteo,2006,40.000000,0,365,365,False
+Mersa Matruh,Open-Meteo,2007,40.000000,0,365,365,False
+Mersa Matruh,Open-Meteo,2008,40.000000,0,366,366,False
+Minya,NOAA,2005,40.000000,10,350,365,False
+Minya,NOAA,2006,40.000000,9,348,365,False
+Minya,NOAA,2007,40.000000,18,349,365,False
+Minya,NOAA,2008,40.000000,18,352,366,False
+Minya,Open-Meteo,2005,40.000000,13,365,365,False
+Minya,Open-Meteo,2006,40.000000,18,365,365,False
+Minya,Open-Meteo,2007,40.000000,21,365,365,False
+Minya,Open-Meteo,2008,40.000000,10,366,366,False
+Siwa,NOAA,2005,40.000000,24,349,365,False
+Siwa,NOAA,2006,40.000000,31,348,365,False
+Siwa,NOAA,2007,40.000000,28,350,365,False
+Siwa,NOAA,2008,40.000000,35,356,366,False
+Siwa,Open-Meteo,2005,40.000000,3,365,365,False
+Siwa,Open-Meteo,2006,40.000000,6,365,365,False
+Siwa,Open-Meteo,2007,40.000000,10,365,365,False
+Siwa,Open-Meteo,2008,40.000000,2,366,366,False
